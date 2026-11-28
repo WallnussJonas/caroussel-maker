@@ -8,7 +8,7 @@ import base64, datetime, difflib, html, json, os, pathlib, random, re, sys, time
 import requests
 
 GEMINI_KEY = os.environ["GEMINI_API_KEY"]
-GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-2.5-flash"
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.8-flash"
 GEMINI_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
 NICHE = os.getenv("NICHE") or "KI-Tools, Automatisierung und Produktivität"
 HANDLE = os.getenv("HANDLE") or "@deinhandle"
