@@ -21,6 +21,7 @@ jobs:
         run: python content_machine.py propose
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           NICHE: ${{ vars.NICHE }}
           HANDLE: ${{ vars.HANDLE }}
       - name: Telegram-Poll senden
