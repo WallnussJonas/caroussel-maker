@@ -40,6 +40,18 @@ def save(path: pathlib.Path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def quota_info(r) -> str:
+    """Liest die quotaId aus der Google-Fehlermeldung, z.B. '...PerMinute...' oder '...PerDay...'."""
+    try:
+        for d in r.json().get("error", {}).get("details", []):
+            for v in d.get("violations", []):
+                if "quotaId" in v:
+                    return v["quotaId"]
+    except ValueError:
+        pass
+    return "unbekannt"
+
+
 def gemini(prompt: str, grounded: bool = False, json_out: bool = False) -> str:
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.9}}
@@ -61,14 +73,15 @@ def gemini(prompt: str, grounded: bool = False, json_out: bool = False) -> str:
                 parts = data["candidates"][0].get("content", {}).get("parts", [])
                 return "".join(p.get("text", "") for p in parts)
 
-            errors.append(f"{model}: HTTP {r.status_code}")
-            is_day_limit = "PerDay" in r.text
-            if r.status_code == 429 and not is_day_limit and attempt < 2:
-                print(f"Minutenlimit bei {model}, warte {30 * (attempt + 1)} s.")
-                time.sleep(30 * (attempt + 1))
+            quota = quota_info(r)
+            errors.append(f"{model}: HTTP {r.status_code} ({quota})")
+            print(f"{model}: HTTP {r.status_code}, quotaId={quota}")
+            if r.status_code == 429 and "PerMinute" in quota and attempt < 2:
+                wait = 60 * (attempt + 1)
+                print(f"Minutenlimit, warte {wait} s.")
+                time.sleep(wait)
                 continue
-            print(f"{model} nicht nutzbar (HTTP {r.status_code}), nächstes Modell.")
-            break
+            break  # Tageslimit oder unbekannt: sofort nächstes Modell
 
     raise RuntimeError("Alle Gemini-Modelle fehlgeschlagen: " + "; ".join(errors))
 
