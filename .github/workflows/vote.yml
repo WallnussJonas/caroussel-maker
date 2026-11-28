@@ -1,0 +1,66 @@
+name: vote-generate-publish
+on:
+  schedule:
+    - cron: "0 17 * * *"         # 17:00 UTC: Poll schließen, Carousel erstellen und posten
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: content-repo
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Poll schließen
+        id: vote
+        run: python telegram_bot.py close
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Playwright installieren
+        if: steps.vote.outputs.choice != ''
+        run: pip install playwright==1.47.0 && playwright install --with-deps chromium
+      - name: Carousel erstellen
+        if: steps.vote.outputs.choice != ''
+        run: python content_machine.py generate "$CHOICE"
+        env:
+          CHOICE: ${{ steps.vote.outputs.choice }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          NICHE: ${{ vars.NICHE }}
+          HANDLE: ${{ vars.HANDLE }}
+      - name: Commit vor dem Posten
+        if: always()
+        run: |
+          git config user.name "content-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs state
+          if ! git diff --cached --quiet; then
+            git commit -m "carousel $(date +%F)"
+            git pull --rebase
+            git push
+          fi
+      - name: Veröffentlichen
+        if: steps.vote.outputs.choice != ''
+        run: python publish.py
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          PAGES_BASE: ${{ vars.PAGES_BASE }}
+      - name: Commit nach dem Posten
+        if: always()
+        run: |
+          git config user.name "content-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs state
+          if ! git diff --cached --quiet; then
+            git commit -m "published $(date +%F)"
+            git pull --rebase
+            git push
+          fi
