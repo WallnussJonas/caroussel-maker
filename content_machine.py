@@ -10,7 +10,7 @@ import requests
 GEMINI_KEY = os.environ["GEMINI_API_KEY"]
 # Kommagetrennte Liste, wird der Reihe nach probiert. Die IDs müssen zu deinem Konto passen.
 GEMINI_MODELS = [m.strip() for m in
-                 (os.getenv("GEMINI_MODEL") or "gemini-3.8-flash").split(",") if m.strip()]
+                 (os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite").split(",") if m.strip()]
 NICHE = os.getenv("NICHE") or "KI-Tools, Automatisierung und Produktivität"
 HANDLE = os.getenv("HANDLE") or "@deinhandle"
 OUT = pathlib.Path("docs/posts")
@@ -40,21 +40,18 @@ def save(path: pathlib.Path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def quota_info(r) -> str:
-    """Liest die quotaId aus der Google-Fehlermeldung, z.B. '...PerMinute...' oder '...PerDay...'."""
-    try:
-        for d in r.json().get("error", {}).get("details", []):
-            for v in d.get("violations", []):
-                if "quotaId" in v:
-                    return v["quotaId"]
-    except ValueError:
-        pass
+def gemini_limit_kind(r) -> str:
+    """Erkennt den Limit-Typ im Fehlertext: 'tag', 'minute' oder 'unbekannt'."""
+    if "PerDay" in r.text:
+        return "tag"
+    if "PerMinute" in r.text:
+        return "minute"
     return "unbekannt"
 
 
 def gemini(prompt: str, grounded: bool = False, json_out: bool = False) -> str:
     body = {"contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.9}}
+            "generationConfig": {"temperature": 0.9, "maxOutputTokens": 4096}}
     if grounded:
         body["tools"] = [{"google_search": {}}]
     if json_out:
@@ -73,15 +70,17 @@ def gemini(prompt: str, grounded: bool = False, json_out: bool = False) -> str:
                 parts = data["candidates"][0].get("content", {}).get("parts", [])
                 return "".join(p.get("text", "") for p in parts)
 
-            quota = quota_info(r)
-            errors.append(f"{model}: HTTP {r.status_code} ({quota})")
-            print(f"{model}: HTTP {r.status_code}, quotaId={quota}")
-            if r.status_code == 429 and "PerMinute" in quota and attempt < 2:
+            kind = gemini_limit_kind(r)
+            errors.append(f"{model}: HTTP {r.status_code} ({kind})")
+            print(f"{model}: HTTP {r.status_code}, Limit={kind}")
+            print("Meldung:", r.text[:600])
+            # Minuten- und unbekannte 429er warten kurz, Tageslimits nicht
+            if r.status_code == 429 and kind != "tag" and attempt < 2:
                 wait = 60 * (attempt + 1)
-                print(f"Minutenlimit, warte {wait} s.")
+                print(f"Warte {wait} s.")
                 time.sleep(wait)
                 continue
-            break  # Tageslimit oder unbekannt: sofort nächstes Modell
+            break  # Tageslimit oder anderer Fehler: nächstes Modell
 
     raise RuntimeError("Alle Gemini-Modelle fehlgeschlagen: " + "; ".join(errors))
 
