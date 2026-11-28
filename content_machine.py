@@ -8,8 +8,9 @@ import base64, datetime, difflib, html, json, os, pathlib, random, re, sys, time
 import requests
 
 GEMINI_KEY = os.environ["GEMINI_API_KEY"]
-GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.8-flash"
-GEMINI_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+# Kommagetrennte Liste, wird der Reihe nach probiert. Die IDs müssen zu deinem Konto passen.
+GEMINI_MODELS = [m.strip() for m in
+                 (os.getenv("GEMINI_MODEL") or "gemini-3.8-flash").split(",") if m.strip()]
 NICHE = os.getenv("NICHE") or "KI-Tools, Automatisierung und Produktivität"
 HANDLE = os.getenv("HANDLE") or "@deinhandle"
 OUT = pathlib.Path("docs/posts")
@@ -46,11 +47,30 @@ def gemini(prompt: str, grounded: bool = False, json_out: bool = False) -> str:
         body["tools"] = [{"google_search": {}}]
     if json_out:
         body["generationConfig"]["responseMimeType"] = "application/json"
-    r = requests.post(GEMINI_URL, headers={"x-goog-api-key": GEMINI_KEY}, json=body, timeout=240)
-    if not r.ok:
-        raise RuntimeError(f"Gemini-Fehler {r.status_code} bei Modell '{GEMINI_MODEL}': {r.text[:500]}")
-    parts = r.json()["candidates"][0]["content"]["parts"]
-    return "".join(p.get("text", "") for p in parts)
+
+    errors = []
+    for model in GEMINI_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(3):
+            r = requests.post(url, headers={"x-goog-api-key": GEMINI_KEY}, json=body, timeout=240)
+            if r.ok:
+                data = r.json()
+                if not data.get("candidates"):
+                    errors.append(f"{model}: keine Antwort (evtl. blockiert)")
+                    break
+                parts = data["candidates"][0].get("content", {}).get("parts", [])
+                return "".join(p.get("text", "") for p in parts)
+
+            errors.append(f"{model}: HTTP {r.status_code}")
+            is_day_limit = "PerDay" in r.text
+            if r.status_code == 429 and not is_day_limit and attempt < 2:
+                print(f"Minutenlimit bei {model}, warte {30 * (attempt + 1)} s.")
+                time.sleep(30 * (attempt + 1))
+                continue
+            print(f"{model} nicht nutzbar (HTTP {r.status_code}), nächstes Modell.")
+            break
+
+    raise RuntimeError("Alle Gemini-Modelle fehlgeschlagen: " + "; ".join(errors))
 
 
 def gemini_json(prompt: str) -> dict:
