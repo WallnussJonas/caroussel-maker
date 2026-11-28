@@ -1,0 +1,40 @@
+name: propose-topics
+on:
+  schedule:
+    - cron: "0 5 * * *"          # 05:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: content-repo
+  cancel-in-progress: false
+jobs:
+  propose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Recherche und Kandidaten
+        run: python content_machine.py propose
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NICHE: ${{ vars.NICHE }}
+          HANDLE: ${{ vars.HANDLE }}
+      - name: Telegram-Poll senden
+        run: python telegram_bot.py send
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Commit
+        run: |
+          git config user.name "content-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs state
+          if ! git diff --cached --quiet; then
+            git commit -m "propose $(date +%F)"
+            git pull --rebase
+            git push
+          fi
