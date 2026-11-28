@@ -8,7 +8,7 @@ import base64, datetime, difflib, html, json, os, pathlib, random, re, sys, time
 import requests
 
 GEMINI_KEY = os.environ["GEMINI_API_KEY"]
-GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-2.5-flash"
 GEMINI_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
 NICHE = os.getenv("NICHE") or "KI-Tools, Automatisierung und Produktivität"
 HANDLE = os.getenv("HANDLE") or "@deinhandle"
@@ -47,7 +47,8 @@ def gemini(prompt: str, grounded: bool = False, json_out: bool = False) -> str:
     if json_out:
         body["generationConfig"]["responseMimeType"] = "application/json"
     r = requests.post(GEMINI_URL, headers={"x-goog-api-key": GEMINI_KEY}, json=body, timeout=240)
-    r.raise_for_status()
+    if not r.ok:
+        raise RuntimeError(f"Gemini-Fehler {r.status_code} bei Modell '{GEMINI_MODEL}': {r.text[:500]}")
     parts = r.json()["candidates"][0]["content"]["parts"]
     return "".join(p.get("text", "") for p in parts)
 
