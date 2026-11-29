@@ -25,6 +25,11 @@ TYPES = ["cover", "step", "step", "step", "resources", "cta"]  # feste Reihenfol
 USER_AGENT = "content-machine/1.0 (carousel bot; contact: github actions)"
 LANG_RULE = "ALL output text must be in English. Headlines, body, chips, notes and captions."
 
+# Fester Bildstil für das ganze Karussell. Keine Porträts, keine Gesichter.
+STYLE_SUFFIX = ("vertical 4:5 composition, dark moody cinematic lighting, soft depth of field, "
+                "clean dark space in the upper third, no people, no faces, no hands, "
+                "no text, no logos, no watermark")
+
 # Quellen: RSS/Atom. Reddit wird von GitHub-IPs gedrosselt und ist deshalb nicht enthalten.
 FEEDS = [
     ("Hacker News", "https://hnrss.org/frontpage"),
@@ -38,13 +43,12 @@ RELEVANCE = ["ai", "ki", "llm", "gpt", "claude", "gemini", "agent", "automat", "
 MIN_RELEVANT = 5  # ab dieser Trefferzahl wird nur noch gefiltert
 MAX_SOURCE_CHARS = 6000  # begrenzt Eingabe und damit Token-Verbrauch pro Aufruf
 
+# Ein Theme pro Karussell, gewürfelt pro Tag. Alle Folien nutzen dieselben Werte.
 THEMES = [
-    {"fg": "#ffffff", "accent": "#39ff6a", "font": "Inter"},
+    {"fg": "#ffffff", "accent": "#39ff6a", "font": "Archivo Black"},
     {"fg": "#ffffff", "accent": "#ff2a2a", "font": "Archivo Black"},
-    {"fg": "#f5f7ff", "accent": "#7c9cff", "font": "Space Grotesk"},
 ]
-FILTERS = ["none", "grayscale(1) contrast(1.15)",
-           "contrast(1.1) saturate(0.7)", "sepia(.25) contrast(1.05)"]
+FILTERS = ["none", "grayscale(0.3) contrast(1.1)", "contrast(1.08) saturate(0.85)"]
 
 
 # ---------- Hilfsfunktionen ----------
@@ -271,14 +275,19 @@ Tools: {', '.join(topic['tools'])}
 Create an Instagram carousel in how-to format with exactly 6 slides:
 - Slide 1 (cover): headline max. 4 words, body = promise of the guide, max. 20 words
 - Slide 2-4 (step): headline = "1. ...", "2. ...", "3. ...", body = concrete instruction, max. 20 words,
-  with tool, setting, command or number
+  with tool, setting, command or number. note = short handwritten tip, max. 4 words, e.g. "no download needed"
 - Slide 5 (resources): headline = "Tools:", chips = 3 to 5 real tool names, body = one sentence of context
-- Slide 6 (cta): replaced by the code, still fill headline and body
+- Slide 6 (cta): headline and body are replaced by the code, still fill them in
 
-Fields per slide: type, headline, body, chips (only for resources, otherwise []),
-note (short handwritten tip, max. 4 words, sparingly, otherwise ""),
-accent ("green", "red" or "none"),
-bg_prompt (English, cinematic abstract portrait background 4:5, NO text, NO logos, NO faces, NO watermark).
+Fields per slide:
+- type
+- headline
+- body
+- chips (only for resources, otherwise [])
+- note (only for step slides, otherwise "")
+- bg_subject: max. 15 words, a concrete, simple visual scene that illustrates THIS slide's content,
+  e.g. "laptop on a dark desk, simple drag-and-drop graphic editor on screen".
+  No people, no faces, no text, no logos.
 caption: 2 sentences plus 3 hashtags.
 
 Rules from earlier weekly reviews (follow strictly):
@@ -286,7 +295,7 @@ Rules from earlier weekly reviews (follow strictly):
 
 Only correct, realistic steps. No invented numbers, features or menu paths.
 Return ONLY JSON:
-{{"slides": [{{"type": "cover", "headline": "...", "body": "...", "chips": [], "note": "", "accent": "green", "bg_prompt": "..."}}], "caption": "..."}}"""
+{{"slides": [{{"type": "cover", "headline": "...", "body": "...", "chips": [], "note": "", "bg_subject": "..."}}], "caption": "..."}}"""
     return gemini_json(prompt)
 
 
@@ -302,14 +311,14 @@ def sanitize_and_structure(plan: dict, keyword: str) -> dict:
             "body": str(s.get("body", ""))[:200],
             "chips": [str(c)[:30] for c in s.get("chips", [])[:5]] if t == "resources" else [],
             "note": str(s.get("note", ""))[:40] if t == "step" else "",
-            "accent": s.get("accent") if s.get("accent") in ("green", "red", "none") else "none",
-            "bg_prompt": str(s.get("bg_prompt", ""))[:400],
+            "bg_subject": str(s.get("bg_subject", ""))[:200],
         })
-    # Pflicht-CTA: immer letzte Folie, Code setzt Text, KI kann ihn nicht ändern
+    # Pflicht-CTA: Code setzt Text und Motiv, KI kann sie nicht ändern
     clean[-1].update({
         "headline": f"comment {keyword}"[:60],
         "body": f"follow {HANDLE} so I can DM you the full guide",
-        "chips": [], "note": "", "accent": "green",
+        "chips": [], "note": "",
+        "bg_subject": "abstract glowing light streaks, no objects",
     })
     plan["slides"] = clean
     plan["caption"] = (str(plan.get("caption", ""))[:1200]
@@ -326,7 +335,6 @@ def fetch_background(prompt: str, seed: int, path: pathlib.Path) -> bool:
             r = requests.get(url, timeout=180)
             if r.ok and r.headers.get("content-type", "").startswith("image/"):
                 img = Image.open(io.BytesIO(r.content)).convert("RGB")
-                # 8 % unten entfernen, dann auf Zielgröße strecken: Wasserzeichen verschwindet
                 w, h = img.size
                 img = img.crop((0, 0, w, int(h * 0.92))).resize((W, H), Image.LANCZOS)
                 img.save(path, "JPEG", quality=92)
@@ -339,16 +347,13 @@ def fetch_background(prompt: str, seed: int, path: pathlib.Path) -> bool:
 
 def slide_html(s, idx, cfg, bg_path) -> str:
     theme = cfg["theme"]
-    bg_css = ""
+    accent = theme["accent"]
     if bg_path and bg_path.exists():
         uri = "data:image/jpeg;base64," + base64.b64encode(bg_path.read_bytes()).decode()
-        bg_css = f"background-image:url({uri});filter:{cfg['filter']};"
-    accent = {"green": "#39ff6a", "red": "#ff2a2a"}.get(s.get("accent"), theme["accent"])
-    pos = {"cover": "center", "cta": "center", "resources": "top", "step": "bottom"}[s["type"]]
-    place = {"top": "top:130px;",
-             "center": "top:42%;transform:translateY(-50%);",
-             "bottom": "bottom:150px;"}[pos]
-    tt = "uppercase" if cfg["upper"] else "none"
+        bg_style = f"background-image:url({uri});filter:{cfg['filter']};"
+    else:
+        # Fallback für alle Folien gleich, damit kein Bruch entsteht
+        bg_style = "background:radial-gradient(circle at 30% 20%,#1d2a24,#050606);"
     chips = "".join(f'<span class="chip">{html.escape(c)}</span>' for c in s["chips"])
     chips_html = f'<div class="chips">{chips}</div>' if chips else ""
     note_html = f'<div class="note">{html.escape(s["note"])}</div>' if s["note"] else ""
@@ -357,39 +362,40 @@ def slide_html(s, idx, cfg, bg_path) -> str:
 <link href="https://fonts.googleapis.com/css2?family={font}:wght@400;700;900&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <style>
 *{{box-sizing:border-box}}
-body{{margin:0;width:{W}px;height:{H}px;position:relative;overflow:hidden;background:#0b0d0c;
+body{{margin:0;width:{W}px;height:{H}px;position:relative;overflow:hidden;background:#050606;
      color:{theme['fg']};font-family:'{theme['font']}',sans-serif}}
-.bg{{position:absolute;inset:0;background-size:cover;background-position:center;{bg_css}}}
-.shade{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,.25) 45%,rgba(0,0,0,.85))}}
-.wrap{{position:absolute;left:72px;right:72px;max-width:936px;{place}}}
-h1{{font-size:96px;line-height:1.0;margin:0 0 36px;font-weight:900;text-transform:{tt};
-    color:{accent};overflow-wrap:break-word;hyphens:manual;
-    text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:12px}}
+.bg{{position:absolute;inset:0;background-size:cover;background-position:center;{bg_style}}}
+.shade{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.65) 0%,rgba(0,0,0,.25) 40%,rgba(0,0,0,.6) 70%,rgba(0,0,0,.9) 100%)}}
+.brand{{position:absolute;left:72px;top:60px;font-size:30px;font-weight:700;opacity:.9}}
+.idx{{position:absolute;right:72px;top:52px;font-size:50px;font-weight:900;color:{accent}}}
+.wrap{{position:absolute;left:72px;right:72px;top:300px}}
+h1{{font-size:96px;line-height:1.0;margin:0 0 36px;font-weight:900;color:{accent};
+    overflow-wrap:break-word;text-decoration:underline;text-decoration-thickness:6px;
+    text-underline-offset:12px}}
 p{{font-size:40px;line-height:1.25;margin:0;font-weight:700;max-width:920px}}
+.note{{margin-top:24px;text-align:right;font-family:Caveat,cursive;font-size:48px;color:#fff}}
 .chips{{display:flex;flex-direction:column;gap:14px;align-items:flex-start;margin-top:40px}}
 .chip{{background:#fff;color:#000;border-radius:60px;padding:14px 34px;font-size:40px;font-weight:700}}
-.note{{position:absolute;right:72px;bottom:90px;font-family:Caveat,cursive;font-size:48px;color:#fff}}
-.idx{{position:absolute;right:72px;top:52px;font-size:50px;font-weight:700;color:{accent}}}
-.brand{{position:absolute;left:72px;top:60px;font-size:30px;opacity:.85}}
 </style></head><body>
 <div class="bg"></div><div class="shade"></div>
 <div class="brand">{html.escape(HANDLE)}</div><div class="idx">{idx:02d}</div>
-<div class="wrap"><h1>{html.escape(s['headline'])}</h1><p>{html.escape(s['body'])}</p>{chips_html}</div>
-{note_html}
+<div class="wrap"><h1>{html.escape(s['headline'])}</h1><p>{html.escape(s['body'])}</p>{chips_html}{note_html}</div>
 </body></html>"""
 
 
 def render(plan: dict, day: pathlib.Path):
     from playwright.sync_api import sync_playwright  # nur hier nötig
     rnd = random.Random(day.name)
-    cfg = {"theme": rnd.choice(THEMES), "filter": rnd.choice(FILTERS), "upper": rnd.random() < 0.5}
+    # Ein Stil für das ganze Karussell: Theme, Filter und Seed gelten für alle Folien
+    cfg = {"theme": rnd.choice(THEMES), "filter": rnd.choice(FILTERS)}
     seed = rnd.randint(1, 10**6)
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(viewport={"width": W, "height": H})
         for i, s in enumerate(plan["slides"], 1):
             bg = day / f"bg_{i:02d}.jpg"
-            ok = fetch_background(s["bg_prompt"], seed + i, bg)
+            prompt = f"{s['bg_subject']}, {STYLE_SUFFIX}"
+            ok = fetch_background(prompt, seed + i, bg)
             page.set_content(slide_html(s, i, cfg, bg if ok else None), wait_until="load")
             page.evaluate("document.fonts.ready")
             page.screenshot(path=str(day / f"slide_{i:02d}.jpg"), type="jpeg", quality=90)
