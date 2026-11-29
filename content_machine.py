@@ -20,15 +20,19 @@ STATE = pathlib.Path("state")
 HISTORY = STATE / "history.json"
 PENDING = STATE / "pending.json"
 LEARN = STATE / "learnings.json"
+
+# Layout-Größe in CSS-Pixeln (Instagram-Format 4:5)
 W, H = 1080, 1350
+# Render-Faktor: 2 = doppelte Pixeldichte, Ausgabe 2160x2700
+SCALE = 2
 TYPES = ["cover", "step", "step", "step", "resources", "cta"]  # feste Reihenfolge, Code erzwingt sie
 USER_AGENT = "content-machine/1.0 (carousel bot; contact: github actions)"
 LANG_RULE = "ALL output text must be in English. Headlines, body, chips, notes and captions."
 
-# Fester Bildstil für das ganze Karussell. Keine Porträts, keine Gesichter.
-STYLE_SUFFIX = ("vertical 4:5 composition, dark moody cinematic lighting, soft depth of field, "
-                "clean dark space in the upper third, no people, no faces, no hands, "
-                "no text, no logos, no watermark")
+# Fester Fotostil für das ganze Karussell. Konkrete Motive kommen pro Folie aus plan.json.
+PHOTO_STYLE = ("photorealistic professional stock photo, sharp focus, natural soft lighting, "
+               "muted dark tones, shallow depth of field, clean empty space in the upper third, "
+               "no people, no faces, no hands, no text, no logos, no watermark")
 
 # Quellen: RSS/Atom. Reddit wird von GitHub-IPs gedrosselt und ist deshalb nicht enthalten.
 FEEDS = [
@@ -275,7 +279,7 @@ Tools: {', '.join(topic['tools'])}
 Create an Instagram carousel in how-to format with exactly 6 slides:
 - Slide 1 (cover): headline max. 4 words, body = promise of the guide, max. 20 words
 - Slide 2-4 (step): headline = "1. ...", "2. ...", "3. ...", body = concrete instruction, max. 20 words,
-  with tool, setting, command or number. note = short handwritten tip, max. 4 words, e.g. "no download needed"
+  with tool, setting, command or number. note = short handwritten tip, max. 4 words, e.g. "no login required"
 - Slide 5 (resources): headline = "Tools:", chips = 3 to 5 real tool names, body = one sentence of context
 - Slide 6 (cta): headline and body are replaced by the code, still fill them in
 
@@ -285,9 +289,11 @@ Fields per slide:
 - body
 - chips (only for resources, otherwise [])
 - note (only for step slides, otherwise "")
-- bg_subject: max. 15 words, a concrete, simple visual scene that illustrates THIS slide's content,
-  e.g. "laptop on a dark desk, simple drag-and-drop graphic editor on screen".
-  No people, no faces, no text, no logos.
+- bg_subject: a concrete photographable object or scene that represents THIS slide's topic,
+  max. 15 words. Good examples: "laptop screen showing a grid of colorful social media post templates",
+  "close-up of a hand-drawn wireframe sketch on a notebook page", "stack of printed brand color swatches on a desk".
+  Bad examples: "abstract", "mood", "technology", "business success".
+  No people, no faces, no hands, no text, no logos.
 caption: 2 sentences plus 3 hashtags.
 
 Rules from earlier weekly reviews (follow strictly):
@@ -318,7 +324,7 @@ def sanitize_and_structure(plan: dict, keyword: str) -> dict:
         "headline": f"comment {keyword}"[:60],
         "body": f"follow {HANDLE} so I can DM you the full guide",
         "chips": [], "note": "",
-        "bg_subject": "abstract glowing light streaks, no objects",
+        "bg_subject": "soft light trails across a dark glass surface",
     })
     plan["slides"] = clean
     plan["caption"] = (str(plan.get("caption", ""))[:1200]
@@ -327,17 +333,20 @@ def sanitize_and_structure(plan: dict, keyword: str) -> dict:
 
 
 def fetch_background(prompt: str, seed: int, path: pathlib.Path) -> bool:
-    """Lädt das Hintergrundbild und schneidet die untere Ecke ab, in der Pollinations sein Logo setzt."""
+    """Lädt das Hintergrundbild in Zielauflösung und schneidet nur die Ecke ab, in der das Logo sitzt."""
+    tw, th = W * SCALE, H * SCALE
     url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt)
-           + f"?width={W}&height={H}&seed={seed}&nologo=true&model=flux")
+           + f"?width={tw}&height={th}&seed={seed}&nologo=true&model=flux")
     for attempt in range(4):
         try:
-            r = requests.get(url, timeout=180)
+            r = requests.get(url, timeout=240)
             if r.ok and r.headers.get("content-type", "").startswith("image/"):
                 img = Image.open(io.BytesIO(r.content)).convert("RGB")
                 w, h = img.size
-                img = img.crop((0, 0, w, int(h * 0.92))).resize((W, H), Image.LANCZOS)
-                img.save(path, "JPEG", quality=92)
+                # Nur 4 % unten abschneiden, nicht stauchen: Schärfe bleibt erhalten
+                img = img.crop((0, 0, w, int(h * 0.96)))
+                img = img.resize((tw, th), Image.LANCZOS)
+                img.save(path, "JPEG", quality=95)
                 return True
         except (requests.RequestException, OSError):
             pass
@@ -391,14 +400,15 @@ def render(plan: dict, day: pathlib.Path):
     seed = rnd.randint(1, 10**6)
     with sync_playwright() as p:
         browser = p.chromium.launch()
-        page = browser.new_page(viewport={"width": W, "height": H})
+        # device_scale_factor=2: Layout bleibt 1080x1350, Ausgabe wird 2160x2700
+        page = browser.new_page(viewport={"width": W, "height": H}, device_scale_factor=SCALE)
         for i, s in enumerate(plan["slides"], 1):
             bg = day / f"bg_{i:02d}.jpg"
-            prompt = f"{s['bg_subject']}, {STYLE_SUFFIX}"
+            prompt = f"{s['bg_subject']}, {PHOTO_STYLE}"
             ok = fetch_background(prompt, seed + i, bg)
             page.set_content(slide_html(s, i, cfg, bg if ok else None), wait_until="load")
             page.evaluate("document.fonts.ready")
-            page.screenshot(path=str(day / f"slide_{i:02d}.jpg"), type="jpeg", quality=90)
+            page.screenshot(path=str(day / f"slide_{i:02d}.jpg"), type="jpeg", quality=95)
             bg.unlink(missing_ok=True)
             time.sleep(3)
         browser.close()
