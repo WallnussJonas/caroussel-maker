@@ -1,0 +1,70 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Free Canva Alternative",
+      "body": "Discover how to design professional graphics for your business for free using the new tool Doory.",
+      "chips": [],
+      "note": "",
+      "bg_subject": "laptop screen displaying a minimalist open design interface with blank canvas and tool palettes"
+    },
+    {
+      "type": "step",
+      "headline": "1. Access Doory",
+      "body": "Navigate to the official Doory website in your browser to start your design project immediately without any barriers.",
+      "chips": [],
+      "note": "no login required",
+      "bg_subject": "close-up of a browser address bar being typed into on a clean desk"
+    },
+    {
+      "type": "step",
+      "headline": "2. Select Template",
+      "body": "Browse the available canvas sizes and select a template that matches your required social media format or flyer.",
+      "chips": [],
+      "note": "simple drag interface",
+      "bg_subject": "grid of various empty design layout frames on a screen"
+    },
+    {
+      "type": "step",
+      "headline": "3. Edit and Export",
+      "body": "Customize your layout with shapes and colors, then click the download button to save your file as an image.",
+      "chips": [],
+      "note": "instant file download",
+      "bg_subject": "high resolution monitor showing a color picker tool and geometric shapes"
+    },
+    {
+      "type": "resources",
+      "headline": "Tools:",
+      "body": "These platforms offer powerful features for creating visual content for your independent business.",
+      "chips": [
+        "Doory",
+        "Canva",
+        "Adobe Express"
+      ],
+      "note": "",
+      "bg_subject": "laptop and smartphone placed next to each other on a wooden table"
+    },
+    {
+      "type": "cta",
+      "headline": "comment DOORY",
+      "body": "follow @productivitycoder\r\n so I can DM you the full guide",
+      "chips": [],
+      "note": "",
+      "bg_subject": "soft light trails across a dark glass surface"
+    }
+  ],
+  "caption": "Looking for a cost-effective way to handle your design tasks? Doory is a great new tool for independent creators to build visuals without a subscription. #designhacks #freedesign #solopreneur\n\nComment DOORY and follow @productivitycoder\r\n, I'll DM you the full guide.",
+  "topic": {
+    "title": "So nutzt du Doory als kostenlose Canva-Alternative",
+    "keyword": "DOORY",
+    "why_now": "Für Selbstständige gibt es mit Doory eine neue, offene und kostenlose Alternative für Grafikdesign-Aufgaben.",
+    "tools": [
+      "Doory",
+      "Canva"
+    ],
+    "source_urls": [
+      "https://www.heise.de/tests/Offen-suess-und-kostenlos-Canva-Alternative-Doory-ausprobiert-11502765.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+    ],
+    "risk": "low"
+  }
+}
