@@ -1,0 +1,76 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Canva-Alternative: Doory kostenlos",
+      "body": "Erfahre, wie du mit dem KI-Tool Doory professionelle Grafiken für dein Business erstellst – komplett kostenlos und intuitiv ohne Abo-Falle.",
+      "chips": [],
+      "note": "",
+      "accent": "green",
+      "bg_prompt": "Cinematic abstract background, soft gradient transitions, professional aesthetic, high resolution, 4:5 aspect ratio, minimalist lighting."
+    },
+    {
+      "type": "step",
+      "headline": "1. Plattform starten",
+      "body": "Besuche doory.ai und registriere dich mit deiner E-Mail-Adresse. Das Tool ist aktuell komplett kostenlos für Selbstständige zugänglich, um Designs direkt zu erstellen.",
+      "chips": [],
+      "note": "Keine Kreditkarte nötig",
+      "accent": "none",
+      "bg_prompt": "Abstract digital canvas background, flowing light waves, modern corporate style, 4:5 aspect ratio, depth of field."
+    },
+    {
+      "type": "step",
+      "headline": "2. Prompt eingeben",
+      "body": "Wähle das gewünschte Format (z.B. Instagram Post) und gib im KI-Befehlsfeld eine präzise Beschreibung deines Designs ein, inklusive Stil und gewünschtem Textinhalt.",
+      "chips": [],
+      "note": "Sei spezifisch bei Details",
+      "accent": "none",
+      "bg_prompt": "Abstract geometric shapes, clean composition, professional studio lighting, 4:5 aspect ratio, soft shadows."
+    },
+    {
+      "type": "step",
+      "headline": "3. Exportieren",
+      "body": "Passe die generierten Elemente bei Bedarf an, wähle deine bevorzugten Farben und klicke auf 'Exportieren', um dein fertiges Bild als PNG direkt zu speichern.",
+      "chips": [],
+      "note": "Sofort einsatzbereit",
+      "accent": "none",
+      "bg_prompt": "Minimalist digital workspace background, soft focus, high quality texture, 4:5 aspect ratio, calm color palette."
+    },
+    {
+      "type": "resources",
+      "headline": "Tools:",
+      "body": "Diese Tools helfen dir dabei, dein Grafikdesign-Level als Selbstständiger effizient und kostengünstig zu steigern.",
+      "chips": [
+        "Doory",
+        "Canva",
+        "Adobe Express"
+      ],
+      "note": "",
+      "accent": "none",
+      "bg_prompt": "Abstract architectural structures, clean lines, professional atmosphere, 4:5 aspect ratio, cinematic lighting."
+    },
+    {
+      "type": "cta",
+      "headline": "comment DOORY",
+      "body": "follow @productivitycoder\r\n so I can DM you the full guide",
+      "chips": [],
+      "note": "",
+      "accent": "green",
+      "bg_prompt": "Cinematic soft abstract gradient, elegant light rays, professional business background, 4:5 aspect ratio."
+    }
+  ],
+  "caption": "Schluss mit teuren Abo-Gebühren für einfache Grafiken, denn mit Doory gibt es eine spannende kostenlose KI-Alternative für Selbstständige. Probiere es direkt aus und gestalte deine nächste Content-Serie in Rekordzeit. #selbstständig #designhacks #ki\n\nComment DOORY and follow @productivitycoder\r\n, I'll DM you the full guide.",
+  "topic": {
+    "title": "So nutzt du Doory als kostenlose Canva-Alternative",
+    "keyword": "DOORY",
+    "why_now": "Für Selbstständige gibt es mit Doory eine neue, offene und kostenlose Alternative für Grafikdesign-Aufgaben.",
+    "tools": [
+      "Doory",
+      "Canva"
+    ],
+    "source_urls": [
+      "https://www.heise.de/tests/Offen-suess-und-kostenlos-Canva-Alternative-Doory-ausprobiert-11502765.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+    ],
+    "risk": "low"
+  }
+}
