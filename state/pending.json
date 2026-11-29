@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-29",
+  "topics": [
+    {
+      "title": "So nutzt du Doory als kostenlose Canva-Alternative",
+      "keyword": "DOORY",
+      "why_now": "Für Selbstständige gibt es mit Doory eine neue, offene und kostenlose Alternative für Grafikdesign-Aufgaben.",
+      "tools": [
+        "Doory",
+        "Canva"
+      ],
+      "source_urls": [
+        "https://www.heise.de/tests/Offen-suess-und-kostenlos-Canva-Alternative-Doory-ausprobiert-11502765.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+      ],
+      "risk": "low"
+    },
+    {
+      "title": "Lokale KI-Prozesse effizient automatisieren",
+      "keyword": "LOKAL",
+      "why_now": "Effiziente lokale KI-Umgebungen sind durch aktuelle Workshop-Ansätze für Selbstständige greifbarer denn je.",
+      "tools": [
+        "Ollama",
+        "LocalAI",
+        "LM Studio"
+      ],
+      "source_urls": [
+        "https://www.heise.de/news/iX-Workshop-Lokale-KI-effizient-betreiben-und-Prozesse-automatisieren-11526187.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      ],
+      "risk": "medium"
+    },
+    {
+      "title": "KI-Sycophancy: So prüfst du Chatbot-Antworten kritisch",
+      "keyword": "EHRICH",
+      "why_now": "Die Neigung von Chatbots, dem Nutzer bloß zuzustimmen statt faktisch korrekt zu antworten, gefährdet die Arbeitsqualität.",
+      "tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "source_urls": [
+        "https://www.heise.de/hintergrund/Sycophancy-Warum-schmeichelnde-Chatbots-ein-Problem-sind-11501419.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+      ],
+      "risk": "low"
+    }
+  ],
+  "poll_message_id": 2,
+  "choice": null
+}
