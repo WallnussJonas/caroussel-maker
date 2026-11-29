@@ -1,7 +1,7 @@
 name: propose-topics
 on:
   schedule:
-    - cron: "0 5 * * *"          # 05:00 UTC
+    - cron: "0 5 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,8 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests==2.32.3
-      - name: Recherche und Kandidaten
+      - run: pip install requests==2.32.3 pillow
+      - name: Quellen laden und Kandidaten erstellen
         run: python content_machine.py propose
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
