@@ -1,0 +1,76 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Doory: Free Canva Alternative",
+      "body": "Discover a powerful, open-source graphic design tool that simplifies your creative workflow without the monthly subscription costs.",
+      "chips": [],
+      "note": "",
+      "accent": "green",
+      "bg_prompt": "cinematic abstract portrait background 4:5, clean minimalist texture, soft ambient studio lighting"
+    },
+    {
+      "type": "step",
+      "headline": "1. Access the platform",
+      "body": "Visit the official Doory website in your browser and sign up or log in to start your first project.",
+      "chips": [],
+      "note": "No download needed",
+      "accent": "none",
+      "bg_prompt": "cinematic abstract portrait background 4:5, soft gradients of blue and white, professional aesthetic"
+    },
+    {
+      "type": "step",
+      "headline": "2. Choose your layout",
+      "body": "Select a template or create a custom canvas size to match your specific social media or marketing requirements.",
+      "chips": [],
+      "note": "Highly intuitive interface",
+      "accent": "none",
+      "bg_prompt": "cinematic abstract portrait background 4:5, blurred geometric shapes, deep teal and charcoal tones"
+    },
+    {
+      "type": "step",
+      "headline": "3. Edit and export",
+      "body": "Use the built-in design tools to customize assets, then export your final high-resolution graphic directly to your device.",
+      "chips": [],
+      "note": "Fast export speeds",
+      "accent": "none",
+      "bg_prompt": "cinematic abstract portrait background 4:5, elegant light streaks, professional business atmosphere"
+    },
+    {
+      "type": "resources",
+      "headline": "Tools:",
+      "body": "These platforms offer versatile design capabilities for independent professionals looking to optimize their creative output.",
+      "chips": [
+        "Doory",
+        "Canva",
+        "Adobe Express"
+      ],
+      "note": "",
+      "accent": "green",
+      "bg_prompt": "cinematic abstract portrait background 4:5, minimalist clean composition, professional office aesthetic"
+    },
+    {
+      "type": "cta",
+      "headline": "comment DOORY",
+      "body": "follow @productivitycoder\r\n so I can DM you the full guide",
+      "chips": [],
+      "note": "",
+      "accent": "green",
+      "bg_prompt": "cinematic abstract portrait background 4:5, soft light reflection, peaceful professional background"
+    }
+  ],
+  "caption": "Looking for a cost-effective way to handle your design tasks? Doory is an excellent alternative that keeps your branding professional without the Canva price tag. #KITools #GraphicDesign #SmallBusiness\n\nComment DOORY and follow @productivitycoder\r\n, I'll DM you the full guide.",
+  "topic": {
+    "title": "So nutzt du Doory als kostenlose Canva-Alternative",
+    "keyword": "DOORY",
+    "why_now": "Für Selbstständige gibt es mit Doory eine neue, offene und kostenlose Alternative für Grafikdesign-Aufgaben.",
+    "tools": [
+      "Doory",
+      "Canva"
+    ],
+    "source_urls": [
+      "https://www.heise.de/tests/Offen-suess-und-kostenlos-Canva-Alternative-Doory-ausprobiert-11502765.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+    ],
+    "risk": "low"
+  }
+}
