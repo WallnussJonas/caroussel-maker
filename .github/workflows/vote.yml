@@ -1,7 +1,7 @@
 name: vote-generate-publish
 on:
   schedule:
-    - cron: "0 17 * * *"         # 17:00 UTC: Poll schließen, Carousel erstellen und posten
+    - cron: "0 17 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests==2.32.3
+      - run: pip install requests==2.32.3 pillow
       - name: Poll schließen
         id: vote
         run: python telegram_bot.py close
@@ -25,7 +25,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Playwright installieren
         if: steps.vote.outputs.choice != ''
-        run: pip install playwright==1.47.0 && playwright install --with-deps chromium
+        run: pip install playwright==1.47.0 pillow && playwright install --with-deps chromium
       - name: Carousel erstellen
         if: steps.vote.outputs.choice != ''
         run: python content_machine.py generate "$CHOICE"
