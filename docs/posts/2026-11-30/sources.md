@@ -1,0 +1,20 @@
+- [Hacker News] The TV Mahjong Game: Straight and to the Point | https://nicole.express/2026/girlfriend-mode-activated.html
+- [Hacker News] I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes) | https://weights-as-code.pages.dev/
+- [Hacker News] Roc version 0.1.0, eight years in the making | https://rtfeldman.com/roc-0.1.0
+- [Hacker News] People report Claude sabotages any ML-related projects/tasks | https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/
+- [Hacker News] Open-source, GPU-first EM simulation and automated meshing for KiCad | https://github.com/0xSufi/fieldforge
+- [heise] GTA VI auf Apple Silicon: Projekt zeigt erste Erfolge | https://www.heise.de/news/GTA-VI-auf-dem-Mac-Erste-Experimente-mit-mickriger-Framerate-11543313.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Amazon will Nvidias KI-Beschleunigern Konkurrenz machen | https://www.heise.de/news/Amazon-will-Nvidias-KI-Beschleunigern-Konkurrenz-machen-11543261.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] HomePod mini 2, AirPods Max 2 und mehr: Neue „Product(RED)“-Produkte von Apple | https://www.heise.de/news/HomePod-mini-2-AirPods-Max-2-und-mehr-Neue-Product-RED-Produkte-von-Apple-11543085.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Euroraum nutzt KI ähnlich häufig wie die USA, investiert aber weniger | https://www.heise.de/news/Euroraum-nutzt-KI-aehnlich-haeufig-wie-die-USA-investiert-aber-weniger-11542246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Unterstützung von mehreren iPhone-SIMs: Apple arbeitet an App-Verbesserungen | https://www.heise.de/news/Unterstuetzung-von-mehreren-iPhone-SIMs-Apple-arbeitet-an-App-Verbesserungen-11539903.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] KI-Update kompakt: Verbraucherschutz, Humanity's First Exam, Siri AI, Gaming | https://www.heise.de/news/KI-Update-kompakt-Verbraucherschutz-Humanity-s-First-Exam-Siri-AI-Gaming-11539087.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] AWS baut eigene Office-Apps für KI-Agenten | https://www.heise.de/news/AWS-baut-eigene-Office-Apps-fuer-KI-Agenten-11542936.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- [Ars Technica] How to tell a cyberattack from a plain old outage | https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/
+- [Ars Technica] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors | https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/
+- [Ars Technica] Grok Bot took unapproved actions, ignored orders to stop, and then denied it | https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+- [Ars Technica] Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI | https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/
+- [Ars Technica] Chainalysis says hackers stole credentials and tokens for all of its customers | https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/

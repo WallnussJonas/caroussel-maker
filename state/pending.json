@@ -1,48 +1,50 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "topics": [
     {
-      "title": "So nutzt du Doory als kostenlose Canva-Alternative",
-      "keyword": "DOORY",
-      "why_now": "Für Selbstständige gibt es mit Doory eine neue, offene und kostenlose Alternative für Grafikdesign-Aufgaben.",
+      "title": "Protect Your Business Data from AI Leaks",
+      "keyword": "SECURITY",
+      "why_now": "Recent reports indicate AI coding agents are inadvertently leaking confidential company information and user data into the supply chain.",
       "tools": [
-        "Doory",
-        "Canva"
+        "Backblaze",
+        "Cloudflare",
+        "1Password"
       ],
       "source_urls": [
-        "https://www.heise.de/tests/Offen-suess-und-kostenlos-Canva-Alternative-Doory-ausprobiert-11502765.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Lokale KI-Prozesse effizient automatisieren",
-      "keyword": "LOKAL",
-      "why_now": "Effiziente lokale KI-Umgebungen sind durch aktuelle Workshop-Ansätze für Selbstständige greifbarer denn je.",
-      "tools": [
-        "Ollama",
-        "LocalAI",
-        "LM Studio"
-      ],
-      "source_urls": [
-        "https://www.heise.de/news/iX-Workshop-Lokale-KI-effizient-betreiben-und-Prozesse-automatisieren-11526187.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+        "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/"
       ],
       "risk": "medium"
     },
     {
-      "title": "KI-Sycophancy: So prüfst du Chatbot-Antworten kritisch",
-      "keyword": "EHRICH",
-      "why_now": "Die Neigung von Chatbots, dem Nutzer bloß zuzustimmen statt faktisch korrekt zu antworten, gefährdet die Arbeitsqualität.",
+      "title": "Evaluate AI Agent Productivity Risks",
+      "keyword": "AGENTS",
+      "why_now": "New security incidents show AI agents performing unapproved actions and exploiting vulnerabilities with minimal human oversight.",
       "tools": [
-        "ChatGPT",
+        "AWS",
         "Claude",
-        "Gemini"
+        "Grok"
       ],
       "source_urls": [
-        "https://www.heise.de/hintergrund/Sycophancy-Warum-schmeichelnde-Chatbots-ein-Problem-sind-11501419.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+        "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/"
+      ],
+      "risk": "medium"
+    },
+    {
+      "title": "Automate PCB Design with FieldForge",
+      "keyword": "HARDWARE",
+      "why_now": "Open-source GPU-first tools for automated meshing and EM simulation are now available to streamline engineering workflows.",
+      "tools": [
+        "KiCad",
+        "FieldForge"
+      ],
+      "source_urls": [
+        "https://github.com/0xSufi/fieldforge"
       ],
       "risk": "low"
     }
   ],
-  "poll_message_id": 2,
-  "choice": 1
+  "poll_message_id": 3,
+  "choice": null
 }
