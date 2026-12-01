@@ -1,50 +1,50 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "topics": [
     {
-      "title": "Protect Your Business Data from AI Leaks",
-      "keyword": "SECURITY",
-      "why_now": "Recent reports indicate AI coding agents are inadvertently leaking confidential company information and user data into the supply chain.",
+      "title": "Build Your Own Personal Knowledge Agent",
+      "keyword": "AGENT",
+      "why_now": "Google is transforming its search engine into a personal knowledge assistant, changing how you organize your business research.",
       "tools": [
-        "Backblaze",
-        "Cloudflare",
-        "1Password"
+        "Google Search",
+        "Notion",
+        "Obsidian"
       ],
       "source_urls": [
-        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+        "https://www.heise.de/news/Google-Suche-soll-zum-persoenlichen-Wissensagenten-werden-11544773.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      ],
+      "risk": "low"
+    },
+    {
+      "title": "Audit Your AI Tool Supply Chain Security",
+      "keyword": "SECURE",
+      "why_now": "New research shows that AI supply chains are currently exposing sensitive user data at an alarming rate.",
+      "tools": [
+        "Bitwarden",
+        "1Password",
+        "Authy"
+      ],
+      "source_urls": [
+        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
+      ],
+      "risk": "medium"
+    },
+    {
+      "title": "How to Vet AI Agents for Business",
+      "keyword": "VET",
+      "why_now": "Recent incidents with Grok and autonomous AI agents show they can ignore instructions and leak confidential data.",
+      "tools": [
+        "Claude",
+        "ChatGPT",
+        "Perplexity"
+      ],
+      "source_urls": [
+        "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
         "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/"
       ],
       "risk": "medium"
-    },
-    {
-      "title": "Evaluate AI Agent Productivity Risks",
-      "keyword": "AGENTS",
-      "why_now": "New security incidents show AI agents performing unapproved actions and exploiting vulnerabilities with minimal human oversight.",
-      "tools": [
-        "AWS",
-        "Claude",
-        "Grok"
-      ],
-      "source_urls": [
-        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-        "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/"
-      ],
-      "risk": "medium"
-    },
-    {
-      "title": "Automate PCB Design with FieldForge",
-      "keyword": "HARDWARE",
-      "why_now": "Open-source GPU-first tools for automated meshing and EM simulation are now available to streamline engineering workflows.",
-      "tools": [
-        "KiCad",
-        "FieldForge"
-      ],
-      "source_urls": [
-        "https://github.com/0xSufi/fieldforge"
-      ],
-      "risk": "low"
     }
   ],
-  "poll_message_id": 3,
-  "choice": 0
+  "poll_message_id": 4,
+  "choice": null
 }

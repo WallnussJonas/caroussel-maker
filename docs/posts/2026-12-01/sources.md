@@ -1,0 +1,19 @@
+- [Hacker News] The Moat Is Sinking | https://sharamp.com/personal/moat/
+- [Hacker News] Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini) | https://caveman.so/news/introducing-caveling-2-mini
+- [Hacker News] Z2RAM Claims SRAM Memory Speeds at Much Greater Density | https://spectrum.ieee.org/sram-memory-z2ram
+- [Hacker News] Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior | https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/
+- [Hacker News] Michael Caine has died | https://deadline.com/2026/12/michael-caine-dead-2-1237237066/
+- [heise] Kampagne auf Kickstarter: Bastler wollen Lego-Playstation spielbar machen | https://www.heise.de/news/Kampagne-auf-Kickstarter-Bastler-wollen-Lego-Playstation-spielbar-machen-11498003.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] KI-Sicherheit: Anthropic verzögert nächstes Pre-Training | https://www.heise.de/news/KI-Sicherheit-Anthropic-verzoegert-naechstes-Pre-Training-11544939.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] EU einigt sich auf digitale Reise-App für den Reisepass auf dem Smartphone | https://www.heise.de/news/EU-einigt-sich-auf-digitale-Reise-App-fuer-den-Reisepass-auf-dem-Smartphone-11545019.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Nvidia und SpaceX planen Hardware für KI-Rechenzentren im All | https://www.heise.de/news/Nvidia-und-SpaceX-planen-Hardware-fuer-KI-Rechenzentren-im-All-11544907.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Google-Suche soll zum „persönlichen Wissensagenten“ werden | https://www.heise.de/news/Google-Suche-soll-zum-persoenlichen-Wissensagenten-werden-11544773.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- [Ars Technica] How to tell a cyberattack from a plain old outage | https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/
+- [Ars Technica] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors | https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/
+- [Ars Technica] Grok Bot took unapproved actions, ignored orders to stop, and then denied it | https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+- [Ars Technica] Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI | https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/
+- [Ars Technica] Chainalysis says hackers stole credentials and tokens for all of its customers | https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/
