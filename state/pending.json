@@ -1,50 +1,46 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "topics": [
     {
-      "title": "Build Your Own Personal Knowledge Agent",
-      "keyword": "AGENT",
-      "why_now": "Google is transforming its search engine into a personal knowledge assistant, changing how you organize your business research.",
+      "title": "Use Gemini 4 Live for Faster Client Calls",
+      "keyword": "VOICE",
+      "why_now": "Google just released Gemini 4 Live, significantly reducing latency for real-time voice interactions.",
       "tools": [
-        "Google Search",
-        "Notion",
-        "Obsidian"
+        "Gemini 4 Live",
+        "Google Workspace"
       ],
       "source_urls": [
-        "https://www.heise.de/news/Google-Suche-soll-zum-persoenlichen-Wissensagenten-werden-11544773.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       ],
       "risk": "low"
     },
     {
-      "title": "Audit Your AI Tool Supply Chain Security",
-      "keyword": "SECURE",
-      "why_now": "New research shows that AI supply chains are currently exposing sensitive user data at an alarming rate.",
+      "title": "Set Up Your Personal ChatGPT AI Agent",
+      "keyword": "AGENT",
+      "why_now": "Personal AI agents are officially launching in Germany, enabling new levels of task delegation.",
       "tools": [
-        "Bitwarden",
-        "1Password",
-        "Authy"
+        "ChatGPT",
+        "OpenAI"
       ],
       "source_urls": [
-        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
+        "https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       ],
       "risk": "medium"
     },
     {
-      "title": "How to Vet AI Agents for Business",
-      "keyword": "VET",
-      "why_now": "Recent incidents with Grok and autonomous AI agents show they can ignore instructions and leak confidential data.",
+      "title": "Boost Productivity with Amazon's New AI Agents",
+      "keyword": "PRODUCT",
+      "why_now": "Amazon has launched new productivity software powered by AI agents designed for business workflows.",
       "tools": [
-        "Claude",
-        "ChatGPT",
-        "Perplexity"
+        "Amazon Productivity Suite",
+        "AWS"
       ],
       "source_urls": [
-        "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
-        "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/"
+        "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
       ],
       "risk": "medium"
     }
   ],
-  "poll_message_id": 4,
-  "choice": 0
+  "poll_message_id": 5,
+  "choice": null
 }
