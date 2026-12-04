@@ -11,5 +11,20 @@
     ],
     "keyword": "DOORY",
     "media_id": null
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Building your own AI-powered solopreneur setup",
+    "tools": [
+      "Claude",
+      "OpenAI",
+      "Amazon AI Agents"
+    ],
+    "source_urls": [
+      "https://drawsolve.com/blog/building-with-ai",
+      "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    ],
+    "keyword": "BUILD",
+    "media_id": null
   }
 ]

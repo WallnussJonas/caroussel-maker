@@ -1,0 +1,72 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Build Your AI Setup",
+      "body": "Quit the corporate grind and scale your solo business by building a custom, AI-powered automation system today.",
+      "chips": [],
+      "note": "",
+      "bg_subject": "a minimalist wooden desk with a single high-end monitor and a potted plant"
+    },
+    {
+      "type": "step",
+      "headline": "1. Define Workflow",
+      "body": "Use Claude to map your repetitive tasks; input your current process and ask for an optimized automation strategy.",
+      "chips": [],
+      "note": "keep prompts specific",
+      "bg_subject": "a clean notebook with a complex flow chart drawn in black ink"
+    },
+    {
+      "type": "step",
+      "headline": "2. Deploy Agent",
+      "body": "Configure OpenAI Assistants API to manage your email triage and client scheduling based on your custom business logic.",
+      "chips": [],
+      "note": "check system instructions",
+      "bg_subject": "an open laptop displaying a terminal interface with clean white code text"
+    },
+    {
+      "type": "step",
+      "headline": "3. Scale Infrastructure",
+      "body": "Connect Amazon Bedrock agents to your database to handle data retrieval and document analysis without manual overhead.",
+      "chips": [],
+      "note": "secure your API",
+      "bg_subject": "a server rack with blinking blue indicator lights in a dark room"
+    },
+    {
+      "type": "resources",
+      "headline": "Tools:",
+      "body": "These platforms provide the foundation for building scalable, high-performance solopreneur workflows.",
+      "chips": [
+        "Claude",
+        "OpenAI API",
+        "Amazon Bedrock"
+      ],
+      "note": "",
+      "bg_subject": "three separate tablets arranged in a row on a white surface"
+    },
+    {
+      "type": "cta",
+      "headline": "comment BUILD",
+      "body": "follow @productivitycoder\r\n so I can DM you the full guide",
+      "chips": [],
+      "note": "",
+      "bg_subject": "soft light trails across a dark glass surface"
+    }
+  ],
+  "caption": "The transition to independent AI-powered work is becoming the new standard for modern professionals. Master these tools to reclaim your time and scale your output effectively. #AIForBusiness #Solopreneur #FutureOfWork\n\nComment BUILD and follow @productivitycoder\r\n, I'll DM you the full guide.",
+  "topic": {
+    "title": "Building your own AI-powered solopreneur setup",
+    "keyword": "BUILD",
+    "why_now": "More professionals are quitting big tech to leverage AI agents for independent, custom-built solutions.",
+    "tools": [
+      "Claude",
+      "OpenAI",
+      "Amazon AI Agents"
+    ],
+    "source_urls": [
+      "https://drawsolve.com/blog/building-with-ai",
+      "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    ],
+    "risk": "low"
+  }
+}
