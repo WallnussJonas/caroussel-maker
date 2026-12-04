@@ -1,46 +1,48 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "topics": [
     {
-      "title": "Use Gemini 4 Live for Faster Client Calls",
-      "keyword": "VOICE",
-      "why_now": "Google just released Gemini 4 Live, significantly reducing latency for real-time voice interactions.",
+      "title": "Automate personal finance management with Claude",
+      "keyword": "FINANCE",
+      "why_now": "Claude has recently launched new native features specifically designed to help users manage their personal finances.",
       "tools": [
-        "Gemini 4 Live",
-        "Google Workspace"
+        "Claude"
       ],
       "source_urls": [
-        "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
       ],
       "risk": "low"
     },
     {
-      "title": "Set Up Your Personal ChatGPT AI Agent",
-      "keyword": "AGENT",
-      "why_now": "Personal AI agents are officially launching in Germany, enabling new levels of task delegation.",
+      "title": "Building your own AI-powered solopreneur setup",
+      "keyword": "BUILD",
+      "why_now": "More professionals are quitting big tech to leverage AI agents for independent, custom-built solutions.",
       "tools": [
-        "ChatGPT",
-        "OpenAI"
+        "Claude",
+        "OpenAI",
+        "Amazon AI Agents"
       ],
       "source_urls": [
-        "https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://drawsolve.com/blog/building-with-ai",
+        "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
       ],
-      "risk": "medium"
+      "risk": "low"
     },
     {
-      "title": "Boost Productivity with Amazon's New AI Agents",
-      "keyword": "PRODUCT",
-      "why_now": "Amazon has launched new productivity software powered by AI agents designed for business workflows.",
+      "title": "Auditing your AI supply chain for data leaks",
+      "keyword": "SECURE",
+      "why_now": "Recent research shows that AI supply chains are leaking secret user data at an alarming rate.",
       "tools": [
-        "Amazon Productivity Suite",
-        "AWS"
+        "Grok",
+        "ArtexPot"
       ],
       "source_urls": [
-        "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+        "https://github.com/NebuSec/ArtexPot"
       ],
       "risk": "medium"
     }
   ],
-  "poll_message_id": 5,
-  "choice": 0
+  "poll_message_id": 6,
+  "choice": null
 }

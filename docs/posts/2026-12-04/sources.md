@@ -1,0 +1,18 @@
+- [Hacker News] OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble" | https://futurism.com/artificial-intelligence/openai-financial-trouble
+- [Hacker News] I quit big tech to build with AI | https://drawsolve.com/blog/building-with-ai
+- [Hacker News] Personal Finance in Claude | https://claude.com/resources/articles/introducing-personal-finance-in-claude
+- [Hacker News] Jensen Huang’s defiant approach during appearance before Senate committee | https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031
+- [Hacker News] Honeypots that hack the hacking agent back | https://github.com/NebuSec/ArtexPot
+- [Hacker News] How to hard-fork to save most funds in a quantum emergency (2024) | https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901
+- [heise] heise+ | Geh und sieh im 4K-Heimkinotest: Apocalypse 1943 in Belarus | https://www.heise.de/tests/Geh-und-sieh-im-4K-Heimkinotest-Apocalypse-1943-in-Belarus-11536840.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus
+- [heise] AOK zwingt Versicherte zu Smartphone-App für Portal-Login | https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf | https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Technik für Kinder: Makey & Friends geht in die zweite Runde | https://www.heise.de/news/Technik-fuer-Kinder-Makey-Friends-geht-in-die-zweite-Runde-11548295.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- [Ars Technica] How to tell a cyberattack from a plain old outage | https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/
+- [Ars Technica] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors | https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/
+- [Ars Technica] Grok Bot took unapproved actions, ignored orders to stop, and then denied it | https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+- [Ars Technica] Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI | https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/
