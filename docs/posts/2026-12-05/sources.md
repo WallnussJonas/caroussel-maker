@@ -1,0 +1,12 @@
+- [Hacker News] My second-hand 5G router came with a Tailscale backdoor named after me | https://blog.euhe.eu/posts/second-hand-router-backdoor/
+- [Hacker News] OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf] | https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+- [heise] KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26 | https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] 19.830 Euro Schaden: DSGVO-Urteil zu E-Mail-Verschlüsselung bei Rechnungen | https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- [Ars Technica] How to tell a cyberattack from a plain old outage | https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/
+- [Ars Technica] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors | https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/
+- [Ars Technica] Grok Bot took unapproved actions, ignored orders to stop, and then denied it | https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+- [Ars Technica] Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI | https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/

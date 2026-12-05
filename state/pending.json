@@ -1,48 +1,50 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "topics": [
     {
-      "title": "Automate personal finance management with Claude",
-      "keyword": "FINANCE",
-      "why_now": "Claude has recently launched new native features specifically designed to help users manage their personal finances.",
+      "title": "Protect Your Business From AI Data Leaks",
+      "keyword": "LEAK",
+      "why_now": "Recent research shows that AI supply chains are currently exposing sensitive user data at an alarming rate.",
       "tools": [
-        "Claude"
-      ],
-      "source_urls": [
-        "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Building your own AI-powered solopreneur setup",
-      "keyword": "BUILD",
-      "why_now": "More professionals are quitting big tech to leverage AI agents for independent, custom-built solutions.",
-      "tools": [
-        "Claude",
-        "OpenAI",
-        "Amazon AI Agents"
-      ],
-      "source_urls": [
-        "https://drawsolve.com/blog/building-with-ai",
-        "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Auditing your AI supply chain for data leaks",
-      "keyword": "SECURE",
-      "why_now": "Recent research shows that AI supply chains are leaking secret user data at an alarming rate.",
-      "tools": [
-        "Grok",
-        "ArtexPot"
+        "Backblaze",
+        "Tailscale",
+        "Proton Mail"
       ],
       "source_urls": [
         "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-        "https://github.com/NebuSec/ArtexPot"
+        "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
       ],
       "risk": "medium"
+    },
+    {
+      "title": "Secure Your Client Invoices Now",
+      "keyword": "GDPR",
+      "why_now": "A recent court ruling highlights the severe financial risks of using insufficient encryption for business emails containing invoices.",
+      "tools": [
+        "Proton Mail",
+        "Tutanota",
+        "Mailfence"
+      ],
+      "source_urls": [
+        "https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      ],
+      "risk": "low"
+    },
+    {
+      "title": "Verify Digital Authenticity of Your Media",
+      "keyword": "TRUST",
+      "why_now": "As AI-generated content enters legal settings, using professional authentication standards is becoming essential for freelancers.",
+      "tools": [
+        "Sony Camera Authenticity",
+        "Adobe Content Authenticity",
+        "Truepic"
+      ],
+      "source_urls": [
+        "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      ],
+      "risk": "low"
     }
   ],
-  "poll_message_id": 6,
-  "choice": 2
+  "poll_message_id": 7,
+  "choice": null
 }
