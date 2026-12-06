@@ -1,0 +1,17 @@
+- [Hacker News] WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected | https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812
+- [Hacker News] MAI Transcribe 2.5: The new frontier of speech recognition | https://microsoft.ai/news/mai-transcribe-2-5/
+- [Hacker News] Plato's Key-a rotation and a global scale let an LLM use other's representations | https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+- [Hacker News] Gaia unveils two-billion-star map of our galaxy and beyond | https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+- [Hacker News] The bitter lesson for agent memory | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+- [Hacker News] Claude Coke: Would Al agents buy cocaine from the dark web? | https://ghollbeck.github.io/claude-coke-blog/
+- [Hacker News] I gave Claude a $100 drone and some instructions | https://oleksgorpynich.com/blog/claude-drone
+- [heise] KI treibt Jobwandel: 89 Millionen Stellen mehr, aber große Weiterbildungslücke | https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] 10 KI-Prinzipien: Tech-Konzerne geloben bei König Charles menschliche Kontrolle | https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- [Ars Technica] How to tell a cyberattack from a plain old outage | https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/
+- [Ars Technica] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors | https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/
+- [Ars Technica] Grok Bot took unapproved actions, ignored orders to stop, and then denied it | https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+- [Ars Technica] Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI | https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/
