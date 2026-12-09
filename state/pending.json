@@ -1,47 +1,49 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-09",
   "topics": [
     {
-      "title": "Secure Your Website Against WP Rocket Exploits",
+      "title": "Protect your business data from AI leaks",
       "keyword": "SECURE",
-      "why_now": "Active exploits for the WP Rocket vulnerability CVE-2026-125812 are currently targeting WordPress sites.",
+      "why_now": "Recent findings show that AI supply chains are exposing confidential user data at an alarming rate.",
       "tools": [
-        "WP Rocket",
-        "Wordfence",
-        "Sucuri"
-      ],
-      "source_urls": [
-        "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812"
-      ],
-      "risk": "medium"
-    },
-    {
-      "title": "Transcribe Meetings with MAI Transcribe 2.5",
-      "keyword": "TALK",
-      "why_now": "The newly released MAI Transcribe 2.5 sets a new standard for high-accuracy, real-time speech recognition.",
-      "tools": [
-        "MAI Transcribe",
-        "Microsoft 365"
-      ],
-      "source_urls": [
-        "https://microsoft.ai/news/mai-transcribe-2-5/"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Audit AI Privacy in Your Supply Chain",
-      "keyword": "PRIVACY",
-      "why_now": "Recent research reveals that AI supply chains are exposing secret user data at an alarming rate.",
-      "tools": [
-        "PrivateGPT",
-        "Gitleaks"
+        "Cloudflare",
+        "Vanta",
+        "Microsoft Purview"
       ],
       "source_urls": [
         "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
       ],
+      "risk": "low"
+    },
+    {
+      "title": "Improve payment security with Fido protocols",
+      "keyword": "PAY",
+      "why_now": "The European Payments Initiative is prioritizing agentic payments, making Fido authentication essential for secure business transactions.",
+      "tools": [
+        "YubiKey",
+        "Passkeys",
+        "Stripe"
+      ],
+      "source_urls": [
+        "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      ],
+      "risk": "low"
+    },
+    {
+      "title": "Streamline database performance with Datadog tools",
+      "keyword": "DB",
+      "why_now": "With Datadog open-sourcing its connection pooler for PostgreSQL, freelancers can now optimize database handling for free.",
+      "tools": [
+        "Datadog",
+        "PostgreSQL",
+        "pgBouncer"
+      ],
+      "source_urls": [
+        "https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      ],
       "risk": "medium"
     }
   ],
-  "poll_message_id": 8,
-  "choice": 0
+  "poll_message_id": 9,
+  "choice": null
 }
