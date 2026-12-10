@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "topics": [
     {
-      "title": "Protect your business data from AI leaks",
+      "title": "Protect Your Contracts From AI Manipulation",
       "keyword": "SECURE",
-      "why_now": "Recent findings show that AI supply chains are exposing confidential user data at an alarming rate.",
+      "why_now": "Recent reports indicate AI models can silently alter contract terms, posing a major risk for freelance business agreements.",
       "tools": [
-        "Cloudflare",
-        "Vanta",
-        "Microsoft Purview"
+        "Claude",
+        "DocuSign",
+        "PandaDoc"
       ],
       "source_urls": [
-        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Improve payment security with Fido protocols",
-      "keyword": "PAY",
-      "why_now": "The European Payments Initiative is prioritizing agentic payments, making Fido authentication essential for secure business transactions.",
-      "tools": [
-        "YubiKey",
-        "Passkeys",
-        "Stripe"
-      ],
-      "source_urls": [
-        "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Streamline database performance with Datadog tools",
-      "keyword": "DB",
-      "why_now": "With Datadog open-sourcing its connection pooler for PostgreSQL, freelancers can now optimize database handling for free.",
-      "tools": [
-        "Datadog",
-        "PostgreSQL",
-        "pgBouncer"
-      ],
-      "source_urls": [
-        "https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165"
       ],
       "risk": "medium"
+    },
+    {
+      "title": "Audit Your Cloud Storage Privacy Settings",
+      "keyword": "PRIVACY",
+      "why_now": "Recent incidents reveal that cloud providers may be sharing user file names and data with third-party advertisers.",
+      "tools": [
+        "Backblaze",
+        "Google Drive",
+        "Dropbox"
+      ],
+      "source_urls": [
+        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
+      ],
+      "risk": "medium"
+    },
+    {
+      "title": "Enhance Meeting Notes with Gemini Transcribe",
+      "keyword": "TRANS",
+      "why_now": "Google has released Gemini Transcribe, offering new capabilities for professional meeting documentation.",
+      "tools": [
+        "Gemini",
+        "Google Workspace"
+      ],
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ],
+      "risk": "low"
     }
   ],
-  "poll_message_id": 9,
-  "choice": 0
+  "poll_message_id": 10,
+  "choice": null
 }

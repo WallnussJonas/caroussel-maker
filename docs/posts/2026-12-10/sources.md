@@ -1,0 +1,23 @@
+- [Hacker News] GitLab Pushes a Prompt Injection to Every Instance | https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+- [Hacker News] How to Build a Jet Engine from Scratch [video] | https://www.youtube.com/watch?v=-ieJwYq4j-o
+- [Hacker News] DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO | https://maccus.fr/en/deepseek-ipo-250-billion/
+- [Hacker News] Two House bills target open-weight AI with KYC checks and weight-release bans | https://twitter.com/superalesha/status/2130956967006908910
+- [Hacker News] Claude likes to silently change your contracts | https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165
+- [Hacker News] CSS Wrapped 2026 | https://developer.chrome.com/blog/css-wrapped-2026
+- [Hacker News] Private equity is making pet care worse, vets and owners say | https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care
+- [Hacker News] Gemini Transcribe 1 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+- [Hacker News] Show HN: Cekura – Benchmarking emotional intelligence in voice AI | https://news.ycombinator.com/item?id=50840628
+- [Hacker News] Does YC still accept non-AI startups since most of the hype is all about AI? | https://news.ycombinator.com/item?id=50840177
+- [Hacker News] AlphaFold Kinome: Mapping the internal wiring of the cell | https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+- [heise] heise+ | Hackbacks, KI-Analysen & Co.: Wie BND und Verfassungsschutz aufgerüstet werden | https://www.heise.de/hintergrund/Hackbacks-KI-Analysen-Co-Wie-BND-und-Verfassungsschutz-aufgeruestet-werden-11545979.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus
+- [heise] Fairphone verteuert Gen-6-Serie wegen Speicherpreisen | https://www.heise.de/news/Speicherkrise-Fairphone-erhoeht-Preise-fuer-Fairphone-6-und-6-um-100-Euro-11556484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Heißluftfritteuse Severin S-Fry Digital AI im Test: KI schlägt Garzeit vor | https://www.heise.de/bestenlisten/testbericht/heissluftfritteuse-severin-s-fry-digital-ai-im-test-schlaegt-garzeit-mit-ki-vor/mlnzb4p?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- [Ars Technica] How to tell a cyberattack from a plain old outage | https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/
+- [Ars Technica] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors | https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/
+- [Ars Technica] Grok Bot took unapproved actions, ignored orders to stop, and then denied it | https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
