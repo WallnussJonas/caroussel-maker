@@ -1,49 +1,50 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "topics": [
     {
-      "title": "Protect Your Contracts From AI Manipulation",
-      "keyword": "SECURE",
-      "why_now": "Recent reports indicate AI models can silently alter contract terms, posing a major risk for freelance business agreements.",
+      "title": "Automate Typing with Local AI Assistants",
+      "keyword": "LOCAL",
+      "why_now": "New breakthroughs in local AI technology are making traditional keyboard typing increasingly redundant for daily administrative tasks.",
       "tools": [
-        "Claude",
-        "DocuSign",
-        "PandaDoc"
+        "Ollama",
+        "LM Studio",
+        "GPT4All"
       ],
       "source_urls": [
-        "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165"
+        "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       ],
-      "risk": "medium"
+      "risk": "low"
     },
     {
-      "title": "Audit Your Cloud Storage Privacy Settings",
+      "title": "Audit Your AI Data Privacy Policy",
       "keyword": "PRIVACY",
-      "why_now": "Recent incidents reveal that cloud providers may be sharing user file names and data with third-party advertisers.",
+      "why_now": "Recent revelations about tracking pixels and leaky AI supply chains show that your business data is currently at high risk.",
       "tools": [
         "Backblaze",
-        "Google Drive",
-        "Dropbox"
+        "Privacy Badger",
+        "uBlock Origin"
       ],
       "source_urls": [
         "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-        "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
+        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
       ],
       "risk": "medium"
     },
     {
-      "title": "Enhance Meeting Notes with Gemini Transcribe",
-      "keyword": "TRANS",
-      "why_now": "Google has released Gemini Transcribe, offering new capabilities for professional meeting documentation.",
+      "title": "Visualize Your Business Growth Story",
+      "keyword": "STORY",
+      "why_now": "New simplified tools allow you to turn complex technical data into engaging, animated stories for social media without coding.",
       "tools": [
-        "Gemini",
-        "Google Workspace"
+        "GitHub Unwrapped",
+        "Canva",
+        "CapCut"
       ],
       "source_urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        "https://github-unwrapped.netlify.app"
       ],
       "risk": "low"
     }
   ],
-  "poll_message_id": 10,
-  "choice": 0
+  "poll_message_id": 11,
+  "choice": null
 }

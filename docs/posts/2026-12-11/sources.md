@@ -1,0 +1,19 @@
+- [Hacker News] GPT-6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra/
+- [Hacker News] What insurance claims say about Waymo safety | https://www.swissre.com/reinsurance/insights/waymo-safety.html
+- [Hacker News] Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning | https://arxiv.org/abs/2509.24372
+- [Hacker News] Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login | https://github-unwrapped.netlify.app
+- [heise] Gerüchte: Apple spaltet iPhone-Pro-Reihe 2027 in zwei Varianten auf | https://www.heise.de/news/Vier-Pro-iPhones-2027-Apple-plant-angeblich-zwei-Designlinien-parallel-11558240.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Rohöl im Überfluss, Diesel knapp: Was die IEA für 2027 erwartet | https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Jugendherbergen warnen nach Cyberangriff vor WhatsApp-Phishing | https://www.heise.de/news/Jugendherbergen-warnen-nach-Cyberangriff-vor-WhatsApp-Phishing-11558144.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] OpenAI gründet erste Tochterfirma in Festlandchina | https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Lokale KI macht Tippen überflüssig | c't 3003 | https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie | https://www.heise.de/news/KI-Update-kompakt-everPal-Weight-Space-Labs-Stromverbrauch-Astronomie-11555554.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- [Ars Technica] How to tell a cyberattack from a plain old outage | https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/
+- [Ars Technica] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors | https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/
+- [Ars Technica] Grok Bot took unapproved actions, ignored orders to stop, and then denied it | https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
