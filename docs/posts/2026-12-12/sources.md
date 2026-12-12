@@ -1,0 +1,18 @@
+- [Hacker News] Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks | https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks
+- [Hacker News] Show HN: Hacker News Power Tools | https://veeragoni.github.io/hackernews-powertools/
+- [Hacker News] TableTop-Beamer: Atmospheric projection mapping for tabletop board games | https://github.com/McFredward/TableTop-Beamer
+- [Hacker News] Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon | https://github.com/dadanobel/ptolemy
+- [heise] Top 10: Die beste Heißluftfritteuse ab 50 € im Test – Cosori Airfryer vor Ninja | https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-heissluftfritteuse-ab-50-euro-im-test-cosori-airfryer-vor-ninja/c7y04fp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Xtool O1 Omni Printer im Test: UV-Drucker sind „the next big thing“ | https://www.heise.de/bestenlisten/testbericht/xtool-o1-omni-printer-im-test-uv-drucker-sind-the-next-big-thing/pd5d51k?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Kundendaten von Ryanair und anderen Airlines entwendet | https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe | https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding | https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- [Ars Technica] How to tell a cyberattack from a plain old outage | https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/
+- [Ars Technica] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors | https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/
+- [Ars Technica] Grok Bot took unapproved actions, ignored orders to stop, and then denied it | https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/

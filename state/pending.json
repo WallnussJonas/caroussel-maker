@@ -1,50 +1,49 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "topics": [
     {
-      "title": "Automate Typing with Local AI Assistants",
-      "keyword": "LOCAL",
-      "why_now": "New breakthroughs in local AI technology are making traditional keyboard typing increasingly redundant for daily administrative tasks.",
+      "title": "Agentic Engineering vs Vibe Coding Explained",
+      "keyword": "AGENT",
+      "why_now": "New professional training workshops emphasize the shift from casual prompting to reliable agentic workflows.",
       "tools": [
-        "Ollama",
-        "LM Studio",
-        "GPT4All"
+        "LangChain",
+        "AutoGPT",
+        "Microsoft AutoGen"
       ],
       "source_urls": [
-        "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       ],
       "risk": "low"
     },
     {
-      "title": "Audit Your AI Data Privacy Policy",
-      "keyword": "PRIVACY",
-      "why_now": "Recent revelations about tracking pixels and leaky AI supply chains show that your business data is currently at high risk.",
+      "title": "Optimize Business Costs With GPT-6.3 Astra",
+      "keyword": "BUDGET",
+      "why_now": "OpenAI's latest model release prioritizes significantly lower task execution costs for daily business operations.",
       "tools": [
-        "Backblaze",
-        "Privacy Badger",
-        "uBlock Origin"
+        "OpenAI API",
+        "ChatGPT",
+        "Make.com"
       ],
       "source_urls": [
-        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      ],
+      "risk": "low"
+    },
+    {
+      "title": "Secure Your Business Data From AI Leaks",
+      "keyword": "SECURE",
+      "why_now": "Recent research shows that AI supply chains are exposing private user data at an alarming, unprecedented rate.",
+      "tools": [
+        "Bitwarden",
+        "Signal",
+        "Proton Mail"
+      ],
+      "source_urls": [
         "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
       ],
       "risk": "medium"
-    },
-    {
-      "title": "Visualize Your Business Growth Story",
-      "keyword": "STORY",
-      "why_now": "New simplified tools allow you to turn complex technical data into engaging, animated stories for social media without coding.",
-      "tools": [
-        "GitHub Unwrapped",
-        "Canva",
-        "CapCut"
-      ],
-      "source_urls": [
-        "https://github-unwrapped.netlify.app"
-      ],
-      "risk": "low"
     }
   ],
-  "poll_message_id": 11,
-  "choice": 0
+  "poll_message_id": 12,
+  "choice": null
 }
