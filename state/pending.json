@@ -1,42 +1,44 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "topics": [
     {
-      "title": "Agentic Engineering vs Vibe Coding Explained",
-      "keyword": "AGENT",
-      "why_now": "New professional training workshops emphasize the shift from casual prompting to reliable agentic workflows.",
+      "title": "Use Claude Code to Build Simple Games",
+      "keyword": "GAME",
+      "why_now": "Developers are successfully building functional strategy games using AI agents like Claude Code with minimal manual intervention.",
       "tools": [
-        "LangChain",
-        "AutoGPT",
-        "Microsoft AutoGen"
+        "Claude Code",
+        "Cursor",
+        "GitHub"
       ],
       "source_urls": [
-        "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://www.heise.de/news/Bei-Kyiv-2027-verteidigt-man-die-ukrainische-Hauptstadt-Spiel-entstand-mit-KI-11558753.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       ],
       "risk": "low"
     },
     {
-      "title": "Optimize Business Costs With GPT-6.3 Astra",
-      "keyword": "BUDGET",
-      "why_now": "OpenAI's latest model release prioritizes significantly lower task execution costs for daily business operations.",
+      "title": "Identify AI-Driven Cyberattacks in Your Business",
+      "keyword": "SECURITY",
+      "why_now": "Recent malicious campaigns and autonomous agents exploiting zero-day vulnerabilities highlight the urgent need for better attack detection.",
       "tools": [
-        "OpenAI API",
-        "ChatGPT",
-        "Make.com"
+        "CrowdStrike",
+        "SentinelOne",
+        "Darktrace"
       ],
       "source_urls": [
-        "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://www.air.security/blog-posts/ai-hulud",
+        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+        "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/"
       ],
-      "risk": "low"
+      "risk": "medium"
     },
     {
-      "title": "Secure Your Business Data From AI Leaks",
-      "keyword": "SECURE",
-      "why_now": "Recent research shows that AI supply chains are exposing private user data at an alarming, unprecedented rate.",
+      "title": "Audit Your AI Supply Chain Privacy",
+      "keyword": "PRIVACY",
+      "why_now": "New research shows that AI supply chains can accidentally expose secret user data, requiring better vetting of third-party tools.",
       "tools": [
-        "Bitwarden",
-        "Signal",
-        "Proton Mail"
+        "Privacy.com",
+        "OneTrust",
+        "DataGrail"
       ],
       "source_urls": [
         "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
@@ -44,6 +46,6 @@
       "risk": "medium"
     }
   ],
-  "poll_message_id": 12,
-  "choice": 0
+  "poll_message_id": 13,
+  "choice": null
 }
