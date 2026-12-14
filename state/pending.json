@@ -1,51 +1,50 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "topics": [
     {
-      "title": "Use Claude Code to Build Simple Games",
-      "keyword": "GAME",
-      "why_now": "Developers are successfully building functional strategy games using AI agents like Claude Code with minimal manual intervention.",
+      "title": "Set up a secure local AI environment",
+      "keyword": "LOCAL",
+      "why_now": "Setting up local AI models is becoming a critical skill for privacy-conscious solopreneurs avoiding data leaks.",
       "tools": [
-        "Claude Code",
-        "Cursor",
-        "GitHub"
+        "Ollama",
+        "LM Studio",
+        "GPT4All"
       ],
       "source_urls": [
-        "https://www.heise.de/news/Bei-Kyiv-2027-verteidigt-man-die-ukrainische-Hauptstadt-Spiel-entstand-mit-KI-11558753.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://www.heise.de/ratgeber/Expertentalk-Lokale-KI-einrichten-11553325.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
       ],
       "risk": "low"
     },
     {
-      "title": "Identify AI-Driven Cyberattacks in Your Business",
-      "keyword": "SECURITY",
-      "why_now": "Recent malicious campaigns and autonomous agents exploiting zero-day vulnerabilities highlight the urgent need for better attack detection.",
+      "title": "Audit your cloud data privacy today",
+      "keyword": "AUDIT",
+      "why_now": "Recent reports show that third-party trackers are exposing sensitive user file names to advertisers.",
       "tools": [
-        "CrowdStrike",
-        "SentinelOne",
-        "Darktrace"
+        "uBlock Origin",
+        "Ghostery",
+        "Privacy Badger"
       ],
       "source_urls": [
-        "https://www.air.security/blog-posts/ai-hulud",
-        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-        "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/"
+        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
       ],
-      "risk": "medium"
+      "risk": "low"
     },
     {
-      "title": "Audit Your AI Supply Chain Privacy",
-      "keyword": "PRIVACY",
-      "why_now": "New research shows that AI supply chains can accidentally expose secret user data, requiring better vetting of third-party tools.",
+      "title": "Build your own custom AI stack",
+      "keyword": "STACK",
+      "why_now": "New open-source post-training stacks allow developers to refine AI models for specific business needs.",
       "tools": [
-        "Privacy.com",
-        "OneTrust",
-        "DataGrail"
+        "Grad",
+        "Hugging Face",
+        "PyTorch"
       ],
       "source_urls": [
-        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
+        "https://github.com/gradiated/grad"
       ],
       "risk": "medium"
     }
   ],
-  "poll_message_id": 13,
-  "choice": 0
+  "poll_message_id": 14,
+  "choice": null
 }

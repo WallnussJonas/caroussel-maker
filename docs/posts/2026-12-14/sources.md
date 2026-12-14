@@ -1,0 +1,16 @@
+- [Hacker News] Show HN: Grad – open-source post-training stack for developers | https://github.com/gradiated/grad
+- [Hacker News] Gemini Agent | https://gemini.google/overview/agent/
+- [heise] Niederlage für Apple: Oberstes Gericht der USA lehnt Einspruch ab | https://www.heise.de/news/Niederlage-fuer-Apple-Oberstes-Gericht-der-USA-lehnt-Einspruch-ab-11560645.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Die 10 besten In-Ear-Kopfhörer im Test – Technics vor Airpods Pro 3, Sony & JBL | https://www.heise.de/bestenlisten/testsieger/die-10-besten-in-ear-kopfhoerer-im-test-technics-vor-airpods-pro-3-sony-und-jbl/ef5cmyq?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] heise+ | Expertentalk: Lokale KI einrichten | https://www.heise.de/ratgeber/Expertentalk-Lokale-KI-einrichten-11553325.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus
+- [heise] KI-Hardware: Nvidia plant Mietmodell für einige Cloud-Betreiber | https://www.heise.de/news/Mieten-statt-kaufen-Nvidia-aendert-Strategie-fuer-KI-Chips-11560141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Apple klagt gegen Milliardenstrafe wegen App-Store-Regeln | https://www.heise.de/news/Apple-vs-EU-Kommission-Gericht-verhandelt-ueber-1-84-Milliarden-Strafe-11560461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- [Ars Technica] How to tell a cyberattack from a plain old outage | https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/
+- [Ars Technica] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors | https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/
+- [Ars Technica] Grok Bot took unapproved actions, ignored orders to stop, and then denied it | https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
