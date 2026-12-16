@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "topics": [
     {
-      "title": "Set up a secure local AI environment",
-      "keyword": "LOCAL",
-      "why_now": "Setting up local AI models is becoming a critical skill for privacy-conscious solopreneurs avoiding data leaks.",
+      "title": "Evaluate AI Models for Sustainable Business Efficiency",
+      "keyword": "GREEN",
+      "why_now": "Rising operational costs for AI tools require freelancers to optimize resource consumption for better profitability.",
       "tools": [
-        "Ollama",
-        "LM Studio",
-        "GPT4All"
+        "Gemini",
+        "Python Resource Monitor"
       ],
       "source_urls": [
-        "https://www.heise.de/ratgeber/Expertentalk-Lokale-KI-einrichten-11553325.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
       ],
       "risk": "low"
     },
     {
-      "title": "Audit your cloud data privacy today",
-      "keyword": "AUDIT",
-      "why_now": "Recent reports show that third-party trackers are exposing sensitive user file names to advertisers.",
+      "title": "Audit Your Business Data Privacy in 10 Minutes",
+      "keyword": "SECURE",
+      "why_now": "Recent discoveries of tracking pixels leaking file names show that even trusted cloud tools can compromise business secrets.",
       "tools": [
-        "uBlock Origin",
-        "Ghostery",
-        "Privacy Badger"
+        "Backblaze",
+        "Browser Privacy Shield",
+        "Little Snitch"
       ],
       "source_urls": [
         "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-        "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Build your own custom AI stack",
-      "keyword": "STACK",
-      "why_now": "New open-source post-training stacks allow developers to refine AI models for specific business needs.",
-      "tools": [
-        "Grad",
-        "Hugging Face",
-        "PyTorch"
-      ],
-      "source_urls": [
-        "https://github.com/gradiated/grad"
+        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
       ],
       "risk": "medium"
+    },
+    {
+      "title": "Identify Signs of a Cyberattack vs Outage",
+      "keyword": "DEFEND",
+      "why_now": "With hackers using AI to exploit zero-day vulnerabilities, freelancers must quickly distinguish between technical glitches and active threats.",
+      "tools": [
+        "CrowdStrike",
+        "SentinelOne",
+        "Malwarebytes"
+      ],
+      "source_urls": [
+        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+        "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/"
+      ],
+      "risk": "low"
     }
   ],
-  "poll_message_id": 14,
-  "choice": 0
+  "poll_message_id": 15,
+  "choice": null
 }
