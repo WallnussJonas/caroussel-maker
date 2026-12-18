@@ -1,0 +1,15 @@
+- [Hacker News] Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep | https://valuationvertigo.com/map
+- [Hacker News] Lies, Damned Lies, and AI Benchmarks | https://hamel.dev/blog/posts/benchmarks/
+- [Hacker News] Open-source ~30 MB Go alternative to OpenAI Skydive | https://github.com/web-casa/divemakeup
+- [Hacker News] Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999 | https://www.gr.inc/releases/relic
+- [Hacker News] Pangram Bounty Claimed | https://www.pangram.com/blog/false-positive-bounty-update-2026
+- [heise] Apps Lab: Neues Tool vereinfacht Nutzung von Linux-Apps auf Googlebooks | https://www.heise.de/news/Apps-Lab-Neues-Tool-vereinfacht-Nutzung-von-Linux-Apps-auf-Googlebooks-11565801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Android 18 Beta 2 bringt App-Badges mit Zählfunktion und Bugfixes | https://www.heise.de/news/Android-18-Beta-2-bringt-App-Badges-mit-Zaehlfunktion-und-Bugfixes-11565516.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- [Ars Technica] How to tell a cyberattack from a plain old outage | https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/
+- [Ars Technica] Hundreds of websites deliver potent malware cocktail to unsuspecting visitors | https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/

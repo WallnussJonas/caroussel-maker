@@ -1,47 +1,49 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "topics": [
     {
-      "title": "Automate AWS Cost Analysis with AI Agents",
-      "keyword": "FINOPS",
-      "why_now": "New AI-driven agents can now analyze organization-wide cloud spending, saving solopreneurs hours of manual accounting.",
+      "title": "Evaluate AI Models Like A Pro",
+      "keyword": "BENCHMARK",
+      "why_now": "Recent findings highlight how AI benchmarks can be misleading for business applications.",
       "tools": [
-        "AWS",
-        "Amazon Bedrock"
+        "Hamel.dev",
+        "OpenAI",
+        "Anthropic"
       ],
       "source_urls": [
-        "https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://hamel.dev/blog/posts/benchmarks/"
       ],
       "risk": "low"
     },
     {
-      "title": "Monitor Balcony Solar Yield Using AI",
-      "keyword": "ENERGY",
-      "why_now": "Modern AI-assisted scripts can now interpret data from balcony power plants to optimize your energy consumption.",
+      "title": "Secure Your Business Data From AI Leaks",
+      "keyword": "PRIVACY",
+      "why_now": "New research shows that AI supply chains are currently exposing sensitive user data at an alarming rate.",
       "tools": [
-        "Python",
-        "Home Assistant"
+        "Backblaze",
+        "Optimizely"
       ],
       "source_urls": [
-        "https://www.heise.de/ratgeber/Solarertrag-mit-KI-Hilfe-aus-einem-Balkonkraftwerk-auslesen-11373995.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Build Your First Coding Agent",
-      "keyword": "CODING",
-      "why_now": "Minimal coding agents like 'Projekt Pi' are now available, allowing solopreneurs to build custom automation tools efficiently.",
-      "tools": [
-        "VS Code",
-        "Cursor",
-        "GitHub Copilot"
-      ],
-      "source_urls": [
-        "https://www.heise.de/tests/Projekt-Pi-Minimaler-Coding-Agent-zum-Ausbauen-im-Test-11545440.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+        "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/"
       ],
       "risk": "medium"
+    },
+    {
+      "title": "Build Lean AI Agents With Go",
+      "keyword": "GOLANG",
+      "why_now": "A new 30MB lightweight alternative to OpenAI tools has emerged for developers seeking efficiency.",
+      "tools": [
+        "Divemakeup",
+        "Go"
+      ],
+      "source_urls": [
+        "https://github.com/web-casa/divemakeup"
+      ],
+      "risk": "low"
     }
   ],
-  "poll_message_id": 16,
-  "choice": 0
+  "poll_message_id": 17,
+  "choice": null
 }
