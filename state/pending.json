@@ -1,49 +1,50 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "topics": [
     {
-      "title": "Evaluate AI Models Like A Pro",
-      "keyword": "BENCHMARK",
-      "why_now": "Recent findings highlight how AI benchmarks can be misleading for business applications.",
+      "title": "Run Local AI Agents Without Subscription Fees",
+      "keyword": "LOCAL",
+      "why_now": "Recent developments make it possible to run powerful LLMs and agents locally, bypassing cloud privacy risks and monthly costs.",
       "tools": [
-        "Hamel.dev",
-        "OpenAI",
-        "Anthropic"
+        "LM Studio",
+        "Ollama",
+        "GPT4All"
       ],
       "source_urls": [
-        "https://hamel.dev/blog/posts/benchmarks/"
+        "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       ],
       "risk": "low"
     },
     {
-      "title": "Secure Your Business Data From AI Leaks",
+      "title": "Audit Your SaaS for Hidden Tracking Pixels",
       "keyword": "PRIVACY",
-      "why_now": "New research shows that AI supply chains are currently exposing sensitive user data at an alarming rate.",
+      "why_now": "Recent findings reveal that even trusted services may leak user file metadata to third-party ad networks via tracking pixels.",
       "tools": [
-        "Backblaze",
-        "Optimizely"
+        "uBlock Origin",
+        "Privacy Badger",
+        "Ghostery"
       ],
       "source_urls": [
         "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-        "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/"
+        "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
       ],
       "risk": "medium"
     },
     {
-      "title": "Build Lean AI Agents With Go",
-      "keyword": "GOLANG",
-      "why_now": "A new 30MB lightweight alternative to OpenAI tools has emerged for developers seeking efficiency.",
+      "title": "Protect Business Assets From Platform Account Locks",
+      "keyword": "DOMAIN",
+      "why_now": "Independent business owners are reporting incidents of losing domain control and account access, highlighting the need for platform-independent asset management.",
       "tools": [
-        "Divemakeup",
-        "Go"
+        "Cloudflare",
+        "Namecheap",
+        "Porkbun"
       ],
       "source_urls": [
-        "https://github.com/web-casa/divemakeup"
+        "https://news.ycombinator.com/item?id=50962809"
       ],
       "risk": "low"
     }
   ],
-  "poll_message_id": 17,
-  "choice": 0
+  "poll_message_id": 18,
+  "choice": null
 }
