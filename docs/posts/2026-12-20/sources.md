@@ -1,0 +1,16 @@
+- [Hacker News] TypeScript's new Content Mapper API is a big deal | https://colinhacks.com/essays/typescript-content-mappers
+- [Hacker News] Don't pay Claude API rates | https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+- [Hacker News] Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel | https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html
+- [Hacker News] MIT + NO CLAUDE License (MITNC-1.0) | https://github.com/the-shop/mitnc
+- [heise] heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren | https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Missing Link: Ein Ring, sie zu knechten – 25 Jahre „Der Herr der Ringe“ im Kino | https://www.heise.de/hintergrund/Missing-Link-Ein-Ring-sie-zu-knechten-25-Jahre-Der-Herr-der-Ringe-im-Kino-11565999.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Heimkino-Jahresrückblick: Die besten Restaurationen 2026 | https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-besten-Restaurationen-2026-11566559.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Top 10: Die beste Dockingstation im Test – Strom, Bild & Daten über ein Kabel | https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-dockingstation-im-test-strom-bild-und-daten-per-usb-c/nvxfwxg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent | https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] A new era of meaner, stealthier payment card skimming attacks is dawning | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
