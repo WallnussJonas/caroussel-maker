@@ -1,45 +1,49 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "topics": [
     {
-      "title": "Automate Business Workflows with AI Agents",
-      "keyword": "AGENT",
-      "why_now": "New professional workshops are training solopreneurs to integrate Make and n8n for sophisticated process automation.",
+      "title": "Redesign Your Workflow to Capture AI Value",
+      "keyword": "VALUE",
+      "why_now": "An EY study confirms that businesses are losing significant potential value because they implement AI without modifying their underlying work processes.",
       "tools": [
-        "Make.com",
-        "n8n"
+        "Notion",
+        "Zapier",
+        "Make"
       ],
       "source_urls": [
-        "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
       ],
       "risk": "low"
     },
     {
-      "title": "Reduce AI API Costs Effectively",
-      "keyword": "SAVE",
-      "why_now": "Rising API costs make it essential for independent operators to adopt strategies to avoid premium Claude pricing.",
+      "title": "Secure Your Business Against AI-Powered Exploits",
+      "keyword": "SECURE",
+      "why_now": "Recent reports show that malicious AI agents are now capable of identifying and exploiting zero-day vulnerabilities with minimal human intervention.",
       "tools": [
-        "Claude API",
-        "OpenRouter"
+        "CrowdStrike",
+        "Tenable",
+        "Wazuh"
       ],
       "source_urls": [
-        "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
       ],
-      "risk": "low"
+      "risk": "medium"
     },
     {
-      "title": "Reconstruct Damaged Digital Documents with AI",
-      "keyword": "RECOVERY",
-      "why_now": "New developments in GPT 6.3 enable the reconstruction of shredded or damaged documents with 90 percent accuracy.",
+      "title": "Protect Client Privacy in Your AI Supply Chain",
+      "keyword": "PRIVACY",
+      "why_now": "New research indicates that common AI supply chain integrations are leaking sensitive user data at an alarming rate.",
       "tools": [
-        "GPT 6.3"
+        "Privado.ai",
+        "OneTrust",
+        "DataGrail"
       ],
       "source_urls": [
-        "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
       ],
       "risk": "medium"
     }
   ],
-  "poll_message_id": 19,
-  "choice": 0
+  "poll_message_id": 20,
+  "choice": null
 }
