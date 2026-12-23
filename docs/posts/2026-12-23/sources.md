@@ -1,0 +1,17 @@
+- [Hacker News] We found two security vulnerabilities in PewDiePie's Odysseus AI workspace | https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace
+- [Hacker News] Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia? | https://news.ycombinator.com/item?id=51020354
+- [Hacker News] Tell HN: Claude Is Stopping My Everything | https://news.ycombinator.com/item?id=51019938
+- [Hacker News] Independent Assessment of Anthropic’s Agent Control and Monitoring Systems | https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+- [Hacker News] Moonshot Kimi 3.2 Flash | https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
+- [Hacker News] Happy Birthday, London Underground | https://plus.maths.org/happy-birthday-london-underground
+- [Hacker News] UTM 5 brings snapshots and disposable VMs to Apple Virtualization | https://github.com/utmapp/UTM/releases/tag/v5.0.8
+- [heise] Apples erstes iPad mini mit OLED: Interessantes aus dem Teardown | https://www.heise.de/news/iPad-mini-8-im-Teardown-Leichter-zu-reparieren-11568738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast | https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Apple macht auch deutsches Supportforum dicht | https://www.heise.de/news/Apple-macht-auch-deutsches-Supportforum-dicht-11568732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] A new era of meaner, stealthier payment card skimming attacks is dawning | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/

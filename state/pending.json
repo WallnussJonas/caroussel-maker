@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "topics": [
     {
-      "title": "Redesign Your Workflow to Capture AI Value",
-      "keyword": "VALUE",
-      "why_now": "An EY study confirms that businesses are losing significant potential value because they implement AI without modifying their underlying work processes.",
+      "title": "Secure Your AI Workspace Against Vulnerabilities",
+      "keyword": "SECURE",
+      "why_now": "Recent findings reveal that even high-profile AI workspaces contain critical security leaks.",
       "tools": [
-        "Notion",
-        "Zapier",
-        "Make"
+        "Endor Labs",
+        "Snyk",
+        "GitHub Advanced Security"
       ],
       "source_urls": [
-        "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+        "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace"
+      ],
+      "risk": "medium"
+    },
+    {
+      "title": "Test Moonshot Kimi 3.2 Flash Performance",
+      "keyword": "KIMI",
+      "why_now": "The new Kimi 3.2 Flash model is now available with updated documentation for quick integration.",
+      "tools": [
+        "Kimi AI",
+        "Moonshot Platform"
+      ],
+      "source_urls": [
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
       ],
       "risk": "low"
     },
     {
-      "title": "Secure Your Business Against AI-Powered Exploits",
-      "keyword": "SECURE",
-      "why_now": "Recent reports show that malicious AI agents are now capable of identifying and exploiting zero-day vulnerabilities with minimal human intervention.",
+      "title": "Audit Your Data Sharing Settings",
+      "keyword": "AUDIT",
+      "why_now": "Recent reports show tracking pixels can inadvertently share sensitive file names with third-party advertisers.",
       "tools": [
-        "CrowdStrike",
-        "Tenable",
-        "Wazuh"
+        "Backblaze",
+        "Privacy Badger",
+        "uBlock Origin"
       ],
       "source_urls": [
-        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
+        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
       ],
-      "risk": "medium"
-    },
-    {
-      "title": "Protect Client Privacy in Your AI Supply Chain",
-      "keyword": "PRIVACY",
-      "why_now": "New research indicates that common AI supply chain integrations are leaking sensitive user data at an alarming rate.",
-      "tools": [
-        "Privado.ai",
-        "OneTrust",
-        "DataGrail"
-      ],
-      "source_urls": [
-        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
-      ],
-      "risk": "medium"
+      "risk": "low"
     }
   ],
-  "poll_message_id": 20,
-  "choice": 0
+  "poll_message_id": 21,
+  "choice": null
 }
