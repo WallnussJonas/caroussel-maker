@@ -1,49 +1,50 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "topics": [
     {
-      "title": "Secure Your AI Workspace Against Vulnerabilities",
+      "title": "Protect Your E-commerce Site From New Skimmers",
       "keyword": "SECURE",
-      "why_now": "Recent findings reveal that even high-profile AI workspaces contain critical security leaks.",
+      "why_now": "Sophisticated new payment card skimming attacks are on the rise, threatening small business revenue.",
       "tools": [
-        "Endor Labs",
-        "Snyk",
-        "GitHub Advanced Security"
+        "Cloudflare",
+        "Sucuri",
+        "Wordfence"
       ],
       "source_urls": [
-        "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace"
+        "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
       ],
       "risk": "medium"
     },
     {
-      "title": "Test Moonshot Kimi 3.2 Flash Performance",
-      "keyword": "KIMI",
-      "why_now": "The new Kimi 3.2 Flash model is now available with updated documentation for quick integration.",
+      "title": "Audit Your SaaS Apps for Data Leaks",
+      "keyword": "PRIVACY",
+      "why_now": "Recent discoveries show that common tracking pixels in cloud services may be sharing sensitive user file names.",
       "tools": [
-        "Kimi AI",
-        "Moonshot Platform"
-      ],
-      "source_urls": [
-        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Audit Your Data Sharing Settings",
-      "keyword": "AUDIT",
-      "why_now": "Recent reports show tracking pixels can inadvertently share sensitive file names with third-party advertisers.",
-      "tools": [
-        "Backblaze",
-        "Privacy Badger",
-        "uBlock Origin"
+        "Ghostery",
+        "uBlock Origin",
+        "Little Snitch"
       ],
       "source_urls": [
         "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
         "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
       ],
       "risk": "low"
+    },
+    {
+      "title": "Improve Decision Making With AI Balance",
+      "keyword": "BALANCE",
+      "why_now": "New research suggests AI can make us smarter or dumber depending on how we integrate it into our workflows.",
+      "tools": [
+        "Claude",
+        "ChatGPT",
+        "Notion AI"
+      ],
+      "source_urls": [
+        "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      ],
+      "risk": "low"
     }
   ],
-  "poll_message_id": 21,
-  "choice": 0
+  "poll_message_id": 22,
+  "choice": null
 }
