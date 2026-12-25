@@ -1,0 +1,16 @@
+- [Hacker News] Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux | https://regolith-desktop.com/
+- [Hacker News] A full 0-click AirDrop chain from a TLS bug | https://calif.io/research/airdrop
+- [Hacker News] The App Store and the end of software scarcity | https://www.manton.org/2026/12/24/the-app-store-and-the.html
+- [heise] heise+ | Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis | https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus
+- [heise] Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline | https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] WhatsApp: Private Chats werden postquantensicher | https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht | https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Streit um Drohnen-Nutzung: SpaceX ändert Starlink-Regeln für Ukraine | https://www.heise.de/news/SpaceX-Starlink-Tempolimit-in-Ukraine-teilweise-aufgehoben-11571553.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] OpenAI-Chef will US-Behörde zur KI-Regulierung | https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] A new era of meaner, stealthier payment card skimming attacks is dawning | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/

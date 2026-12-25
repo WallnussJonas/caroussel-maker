@@ -1,50 +1,51 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "topics": [
     {
-      "title": "Protect Your E-commerce Site From New Skimmers",
-      "keyword": "SECURE",
-      "why_now": "Sophisticated new payment card skimming attacks are on the rise, threatening small business revenue.",
+      "title": "Boost Productivity with Regolith Linux",
+      "keyword": "LINUX",
+      "why_now": "New professional-grade desktop environments are emerging to help solo entrepreneurs optimize their workflows for better focus.",
       "tools": [
-        "Cloudflare",
-        "Sucuri",
-        "Wordfence"
+        "Regolith Desktop",
+        "Ubuntu",
+        "Debian"
       ],
       "source_urls": [
-        "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+        "https://regolith-desktop.com/"
+      ],
+      "risk": "low"
+    },
+    {
+      "title": "Protect Your Business from AI-Driven Phishing",
+      "keyword": "SECURE",
+      "why_now": "With hackers now using AI agents to find 0-day exploits, small business owners must prioritize proactive security measures.",
+      "tools": [
+        "WhatsApp",
+        "Signal",
+        "ProtonMail"
+      ],
+      "source_urls": [
+        "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
       ],
       "risk": "medium"
     },
     {
-      "title": "Audit Your SaaS Apps for Data Leaks",
+      "title": "Audit Your SaaS Data Privacy",
       "keyword": "PRIVACY",
-      "why_now": "Recent discoveries show that common tracking pixels in cloud services may be sharing sensitive user file names.",
+      "why_now": "Recent reports show tracking pixels in backup services are leaking user file metadata to third-party advertising networks.",
       "tools": [
-        "Ghostery",
-        "uBlock Origin",
-        "Little Snitch"
+        "Backblaze",
+        "Little Snitch",
+        "NextDNS"
       ],
       "source_urls": [
         "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
         "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
       ],
       "risk": "low"
-    },
-    {
-      "title": "Improve Decision Making With AI Balance",
-      "keyword": "BALANCE",
-      "why_now": "New research suggests AI can make us smarter or dumber depending on how we integrate it into our workflows.",
-      "tools": [
-        "Claude",
-        "ChatGPT",
-        "Notion AI"
-      ],
-      "source_urls": [
-        "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      ],
-      "risk": "low"
     }
   ],
-  "poll_message_id": 22,
-  "choice": 0
+  "poll_message_id": 23,
+  "choice": null
 }
