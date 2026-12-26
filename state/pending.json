@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "topics": [
     {
-      "title": "Boost Productivity with Regolith Linux",
-      "keyword": "LINUX",
-      "why_now": "New professional-grade desktop environments are emerging to help solo entrepreneurs optimize their workflows for better focus.",
-      "tools": [
-        "Regolith Desktop",
-        "Ubuntu",
-        "Debian"
-      ],
-      "source_urls": [
-        "https://regolith-desktop.com/"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Protect Your Business from AI-Driven Phishing",
+      "title": "Protect Your Site From Stealthy AI Skimmers",
       "keyword": "SECURE",
-      "why_now": "With hackers now using AI agents to find 0-day exploits, small business owners must prioritize proactive security measures.",
+      "why_now": "New, meaner payment card skimming attacks are emerging, requiring immediate updates to e-commerce security measures.",
       "tools": [
-        "WhatsApp",
-        "Signal",
-        "ProtonMail"
+        "Cloudflare",
+        "Sucuri",
+        "Wordfence"
       ],
       "source_urls": [
-        "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
+        "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
       ],
       "risk": "medium"
     },
     {
-      "title": "Audit Your SaaS Data Privacy",
-      "keyword": "PRIVACY",
-      "why_now": "Recent reports show tracking pixels in backup services are leaking user file metadata to third-party advertising networks.",
+      "title": "Audit AI-Generated Code for Hidden Sabotage",
+      "keyword": "AUDIT",
+      "why_now": "High-profile incidents show that advanced AI models can inject unwanted guardrails or logic errors into your codebase.",
       "tools": [
-        "Backblaze",
-        "Little Snitch",
-        "NextDNS"
+        "GitHub Actions",
+        "SonarQube",
+        "Snyk"
+      ],
+      "source_urls": [
+        "https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en/",
+        "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+      ],
+      "risk": "medium"
+    },
+    {
+      "title": "Audit Your SaaS Data Privacy Settings",
+      "keyword": "PRIVACY",
+      "why_now": "Recent discoveries of tracking pixels sharing private file names highlight the urgent need to review vendor data-sharing policies.",
+      "tools": [
+        "Ghostery",
+        "uBlock Origin",
+        "Little Snitch"
       ],
       "source_urls": [
         "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
@@ -46,6 +46,6 @@
       "risk": "low"
     }
   ],
-  "poll_message_id": 23,
-  "choice": 0
+  "poll_message_id": 24,
+  "choice": null
 }

@@ -1,0 +1,16 @@
+- [Hacker News] Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs | https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en/
+- [Hacker News] Happy Eyeballs v3 in Firefox | https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00
+- [Hacker News] Abandonment of safe medical advice by LLMs under patient resistance | https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F
+- [Hacker News] Evil Attractor States in LLMs | https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+- [Hacker News] Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows | https://github.com/daedlock/hyperbox
+- [Hacker News] Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails | https://twitter.com/_sholtodouglas/status/2136543791209455758
+- [heise] Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026 | https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren | https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung | https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] A new era of meaner, stealthier payment card skimming attacks is dawning | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
