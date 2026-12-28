@@ -1,0 +1,17 @@
+- [Hacker News] A SpaceX Odyssey: Hacking the Starlink User Terminal | https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/
+- [Hacker News] SomebodyGPT – Humans Replace AI | https://somebodygpt.com/
+- [Hacker News] Joining Thinking Machines | https://www.andyrdt.com/posts/joining-thinking-machines
+- [Hacker News] Writing Leads to Thinking | https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/
+- [heise] Apple TV: Diese Shows wurden und werden eingestellt | https://www.heise.de/news/Apple-TV-Diese-Shows-wurden-und-werden-eingestellt-11572271.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] macOS: ChatGPT-App verliert Intel-Unterstützung | https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] iPhone Duo: Apple warnt vor Dingen, die Nutzer nicht tun sollten | https://www.heise.de/news/iPhone-Duo-Apple-warnt-vor-Dingen-die-Nutzer-nicht-tun-sollten-11572279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] heise-Angebot: c’t-Webinar: Photovoltaik für Einsteiger | https://www.heise.de/news/c-t-Webinar-Photovoltaik-fuer-Einsteiger-11559652.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] heise-Angebot: iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten | https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] 2026 was the year that AI changed security forever | https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
+- [Ars Technica] A new era of meaner, stealthier payment card skimming attacks is dawning | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/

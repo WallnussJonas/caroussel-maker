@@ -1,51 +1,49 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "topics": [
     {
-      "title": "How to implement AI multi-agent systems",
-      "keyword": "AGENTS",
-      "why_now": "Multi-agent systems are becoming a key integration requirement for custom software in 2027.",
+      "title": "Protect Your Business Data From AI Scrapers",
+      "keyword": "SECURITY",
+      "why_now": "The rise of AI-driven security threats and privacy leaks in 2026 makes active data protection essential for solopreneurs.",
       "tools": [
-        "LangChain",
-        "Microsoft AutoGen",
-        "CrewAI"
+        "Cloudflare",
+        "Robots.txt",
+        "Bitwarden"
       ],
       "source_urls": [
-        "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      ],
-      "risk": "medium"
-    },
-    {
-      "title": "Securing your business against AI-powered cyber threats",
-      "keyword": "DEFENSE",
-      "why_now": "New reports show that hackers are increasingly using AI agents to exploit 0-day vulnerabilities automatically.",
-      "tools": [
-        "Tanium",
-        "CrowdStrike",
-        "OSAI Defense"
-      ],
-      "source_urls": [
-        "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-        "https://osaidefense.org/",
-        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
-      ],
-      "risk": "medium"
-    },
-    {
-      "title": "Auditing your AI stack for data leaks",
-      "keyword": "PRIVACY",
-      "why_now": "Recent research reveals an alarming rate of sensitive user data being exposed through leaky AI supply chains.",
-      "tools": [
-        "DataDog",
-        "Privado",
-        "BigID"
-      ],
-      "source_urls": [
+        "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
         "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
       ],
       "risk": "low"
+    },
+    {
+      "title": "Audit Your Apps for Data Privacy Risks",
+      "keyword": "PRIVACY",
+      "why_now": "Recent discoveries of tracking pixels sharing file names with third parties highlight the need for strict cloud app auditing.",
+      "tools": [
+        "Little Snitch",
+        "NextDNS"
+      ],
+      "source_urls": [
+        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
+      ],
+      "risk": "low"
+    },
+    {
+      "title": "Secure Mobile Devices Using Microsoft Intune",
+      "keyword": "MOBILE",
+      "why_now": "As security threats evolve, professional management of mobile devices is required to keep business data secure in the cloud.",
+      "tools": [
+        "Microsoft Intune",
+        "Microsoft Defender"
+      ],
+      "source_urls": [
+        "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      ],
+      "risk": "medium"
     }
   ],
-  "poll_message_id": 25,
-  "choice": 0
+  "poll_message_id": 26,
+  "choice": null
 }
