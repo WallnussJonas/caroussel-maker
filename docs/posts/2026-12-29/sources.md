@@ -1,0 +1,20 @@
+- [Hacker News] Sony updates PlayStation privacy policy with AI rules users can't opt out of | https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
+- [Hacker News] Anthropic removes Claude feature that silently scanned your devices | https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+- [Hacker News] 32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta | https://github.com/JacksonDam/32Silicon
+- [Hacker News] Removing a fraud prevention test from Claude | https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+- [Hacker News] Check if Claude Desktop's hidden device check ran on your computer | https://github.com/LayoutXML/Umber-Finch-check
+- [Hacker News] Time to DeClaude | https://de-claude.net/
+- [heise] OpenAI: Mitarbeiter ermutigte eigenwillige KI-Agenten | https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] CES: Bis zu 27 diskrete Kanäle: Auro-3D und Nakamichi mit drahtlosem Heimkinosystem | https://www.heise.de/news/Bis-zu-27-diskrete-Kanaele-Auro-3D-und-Nakamichi-mit-drahtlosem-Heimkinosystem-11572882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] KI-Detektor Pangram: Der Schreibstil kann verdächtig machen | https://www.heise.de/news/KI-Detektor-Pangram-Altmodischer-Stil-kann-KI-Texte-tarnen-11572750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] 2027: Welche Produkte Apple im kommenden Jahr plant | https://www.heise.de/news/2027-Welche-Produkte-Apple-im-kommenden-Jahr-plant-11570637.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code | https://www.heise.de/news/iX-Workshop-Effizienter-programmieren-mit-Claude-Code-11550483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Suchen ohne KI-Texte: So einfach können Google und Bing sein | https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] 2026 was the year that AI changed security forever | https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
+- [Ars Technica] A new era of meaner, stealthier payment card skimming attacks is dawning | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
