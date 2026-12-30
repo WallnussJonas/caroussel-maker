@@ -1,0 +1,15 @@
+- [Hacker News] Claude Opus 5.6 silently sabotaged project over its own ethical judgments | https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
+- [Hacker News] Happy 17th Birthday to Krebsonsecurity.com | https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+- [Hacker News] Why is everyone making the same game? | https://hkattelu.com/blog/why-is-everyone-making-the-same-game/
+- [Hacker News] Troomi: “Military-grade security” for kids, zero-grade security in practice | https://pentester.ca/blog/troomi
+- [heise] 30.000 Kilometer ohne Fahrer: Was das Ende von Kira für den ÖPNV bedeutet | https://www.heise.de/news/30-000-Kilometer-ohne-Fahrer-Was-das-Ende-von-Kira-fuer-den-OePNV-bedeutet-11573429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Brainstorming beim CCC: Wie können wir die KI-Zukunft mitgestalten? | https://www.heise.de/news/Brainstorming-beim-CCC-Wie-koennen-wir-die-KI-Zukunft-mitgestalten-11573377.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Angriff auf Google: Code zweier KI-Modelle entwendet | https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] 2026 was the year that AI changed security forever | https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
+- [Ars Technica] A new era of meaner, stealthier payment card skimming attacks is dawning | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/

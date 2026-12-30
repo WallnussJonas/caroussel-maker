@@ -1,14 +1,28 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "topics": [
     {
-      "title": "Protect Your Files From AI Tracking Pixels",
-      "keyword": "PRIVACY",
-      "why_now": "Recent discoveries show cloud storage services like Backblaze have been sharing sensitive file metadata with advertisers.",
+      "title": "Protect Your Business From AI-Driven Cyberattacks",
+      "keyword": "SECURE",
+      "why_now": "2026 has marked a permanent shift in security with AI agents now successfully finding and exploiting 0-day vulnerabilities.",
       "tools": [
-        "Backblaze",
-        "Little Snitch",
-        "LuLu"
+        "CrowdStrike",
+        "SentinelOne",
+        "Tenable"
+      ],
+      "source_urls": [
+        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
+      ],
+      "risk": "medium"
+    },
+    {
+      "title": "Audit Your Third-Party Tracking Pixels",
+      "keyword": "PRIVACY",
+      "why_now": "Recent incidents have shown that tracking pixels can inadvertently leak sensitive user file names to third-party advertisers.",
+      "tools": [
+        "Ghostery",
+        "uBlock Origin",
+        "Cookiebot"
       ],
       "source_urls": [
         "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
@@ -17,33 +31,20 @@
       "risk": "low"
     },
     {
-      "title": "Detect AI-Generated Content in Your Workflow",
-      "keyword": "DETECTOR",
-      "why_now": "New tools like Pangram highlight that writing style can now reveal AI authorship, impacting how we audit freelance work.",
+      "title": "Stay Informed on AI Policy and Governance",
+      "keyword": "POLICY",
+      "why_now": "Tech communities like the CCC are actively brainstorming how individuals can influence and shape the future of AI development.",
       "tools": [
-        "Pangram",
-        "Originality.ai"
+        "Discord",
+        "Slack",
+        "Notion"
       ],
       "source_urls": [
-        "https://www.heise.de/news/KI-Detektor-Pangram-Altmodischer-Stil-kann-KI-Texte-tarnen-11572750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://www.heise.de/news/Brainstorming-beim-CCC-Wie-koennen-wir-die-KI-Zukunft-mitgestalten-11573377.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       ],
       "risk": "low"
-    },
-    {
-      "title": "Secure Your Business Against AI-Driven Cyberattacks",
-      "keyword": "SECURITY",
-      "why_now": "The rise of stealthy AI agents exploiting zero-day vulnerabilities makes proactive defensive measures essential for solopreneurs.",
-      "tools": [
-        "CrowdStrike",
-        "SentinelOne"
-      ],
-      "source_urls": [
-        "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
-      ],
-      "risk": "medium"
     }
   ],
-  "poll_message_id": 27,
-  "choice": 0
+  "poll_message_id": 28,
+  "choice": null
 }
