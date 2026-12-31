@@ -1,50 +1,49 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "topics": [
     {
-      "title": "Protect Your Business From AI-Driven Cyberattacks",
+      "title": "How to optimize LLM performance prompts",
+      "keyword": "PROMPTS",
+      "why_now": "New research shows how to effectively engineer prompts for better model performance as we head into 2027.",
+      "tools": [
+        "OpenAI API",
+        "Anthropic Console"
+      ],
+      "source_urls": [
+        "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+      ],
+      "risk": "low"
+    },
+    {
+      "title": "Securing your business against AI-driven attacks",
       "keyword": "SECURE",
-      "why_now": "2026 has marked a permanent shift in security with AI agents now successfully finding and exploiting 0-day vulnerabilities.",
+      "why_now": "2026 was a transformative year for AI security, making it essential for solopreneurs to defend against stealthy automated threats.",
       "tools": [
         "CrowdStrike",
         "SentinelOne",
-        "Tenable"
+        "Bitdefender"
       ],
       "source_urls": [
-        "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
+        "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "https://stopartex.com/ttps"
       ],
       "risk": "medium"
     },
     {
-      "title": "Audit Your Third-Party Tracking Pixels",
-      "keyword": "PRIVACY",
-      "why_now": "Recent incidents have shown that tracking pixels can inadvertently leak sensitive user file names to third-party advertisers.",
+      "title": "Complying with new AI image tagging laws",
+      "keyword": "TAGGING",
+      "why_now": "California has moved to outlaw free AI tools that fail to include mandatory metadata tagging for images.",
       "tools": [
-        "Ghostery",
-        "uBlock Origin",
-        "Cookiebot"
+        "Adobe Photoshop",
+        "Midjourney",
+        "Stable Diffusion"
       ],
       "source_urls": [
-        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-        "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
-      ],
-      "risk": "low"
-    },
-    {
-      "title": "Stay Informed on AI Policy and Governance",
-      "keyword": "POLICY",
-      "why_now": "Tech communities like the CCC are actively brainstorming how individuals can influence and shape the future of AI development.",
-      "tools": [
-        "Discord",
-        "Slack",
-        "Notion"
-      ],
-      "source_urls": [
-        "https://www.heise.de/news/Brainstorming-beim-CCC-Wie-koennen-wir-die-KI-Zukunft-mitgestalten-11573377.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
       ],
       "risk": "low"
     }
   ],
-  "poll_message_id": 28,
-  "choice": 0
+  "poll_message_id": 29,
+  "choice": null
 }

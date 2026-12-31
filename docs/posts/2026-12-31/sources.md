@@ -1,0 +1,22 @@
+- [Hacker News] Performance Prompts | https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
+- [Hacker News] Tell HN: Happy New Year | https://news.ycombinator.com/item?id=51130763
+- [Hacker News] 2027 inflation comes early: Gemini Flash API prices double Jan 1 | https://news.ycombinator.com/item?id=51130664
+- [Hacker News] ARTEX attacks and how to stop them | https://stopartex.com/ttps
+- [Hacker News] Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate | https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite
+- [Hacker News] Claude Sift Beacon Evidence | https://github.com/DavidBellamy/claude-sift-beacon-evidence
+- [Hacker News] California outlaws free AI tools that won't tag your pictures | https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging
+- [Hacker News] WhatsApp's metadata collection undermines end-to-end encryption | https://symbolic.software/blog/2026-12-30-whatsapp/
+- [heise] Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen | https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume | https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] heise-Angebot: iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren | https://www.heise.de/news/iX-Workshop-GitOps-mit-ArgoCD-Kubernetes-Deployments-effizient-automatisieren-11550517.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder | https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor | https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust | https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] 2026 was the year that AI changed security forever | https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
+- [Ars Technica] A new era of meaner, stealthier payment card skimming attacks is dawning | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
