@@ -1,0 +1,16 @@
+- [Hacker News] Ask HN: What career will you switch to when AI replaces developers? | https://news.ycombinator.com/item?id=51146328
+- [Hacker News] localhost has automatic subdomains | https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
+- [Hacker News] Tell HN: You can't ever change your Anthropic email | https://news.ycombinator.com/item?id=51145835
+- [Hacker News] The Joy of Kintsugi | https://www.autodidacts.io/the-joy-of-kintsugi/
+- [Hacker News] Tell HN: Opus 5.5 is aggressively checking licenses | https://news.ycombinator.com/item?id=51139671
+- [Hacker News] Ask HN: Good alternatives to Claude? | https://news.ycombinator.com/item?id=51139409
+- [heise] Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen? | https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [heise] Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen | https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+- [Ars Technica] 2026 was the year that AI changed security forever | https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
+- [Ars Technica] A new era of meaner, stealthier payment card skimming attacks is dawning | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- [Ars Technica] Backblaze customer found a tracking pixel that sent user file names to LinkedIn | https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
+- [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- [Ars Technica] Amazon takes another shot at productivity software, this time with AI agents | https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+- [Ars Technica] Backblaze explains why it's sharing customer information with advertisers | https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/
+- [Ars Technica] Amazon says hackers' AI agents found and exploited 0-day with little human input | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+- [Ars Technica] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. | https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
