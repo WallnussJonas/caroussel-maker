@@ -1,52 +1,50 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "topics": [
     {
-      "title": "Boost Cybersecurity for Your Online Store",
+      "title": "Protect Your Business Data From AI Leaks",
       "keyword": "SECURE",
-      "why_now": "Stealthier payment card skimming attacks are on the rise, making robust site protection essential for solo e-commerce owners.",
+      "why_now": "Recent research reveals that AI supply chains are exposing secret user data at an alarming rate.",
       "tools": [
-        "Cloudflare",
-        "Sucuri",
-        "Wordfence"
+        "Backblaze",
+        "LinkedIn",
+        "Privacy Badger"
       ],
       "source_urls": [
-        "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+        "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
       ],
       "risk": "medium"
     },
     {
-      "title": "How to Audit Your Data Privacy Trail",
-      "keyword": "PRIVACY",
-      "why_now": "Recent reports show tracking pixels can leak sensitive user information to third-party advertisers without your knowledge.",
+      "title": "Detect Voice AI Without Heavy Software",
+      "keyword": "DETECT",
+      "why_now": "New research allows you to verify speech integrity using just 18 KiB of C code.",
       "tools": [
-        "uBlock Origin",
-        "Ghostery",
-        "Privacy Badger"
+        "C",
+        "GitHub"
       ],
       "source_urls": [
-        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-        "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
+        "https://arxiv.org/abs/2612.49265"
       ],
       "risk": "low"
     },
     {
-      "title": "Identify Claude Alternatives for Your Business",
-      "keyword": "CLAUDE",
-      "why_now": "With concerns over licensing and account restrictions, many professionals are actively looking for reliable alternatives to Claude.",
+      "title": "Review Your AI Tool Privacy Policies Today",
+      "keyword": "PRIVACY",
+      "why_now": "Platforms like Grok are claiming irrevocable rights to use, reproduce, and redistribute your work.",
       "tools": [
-        "ChatGPT",
-        "Perplexity",
-        "Gemini"
+        "Grok",
+        "Claude",
+        "Sift"
       ],
       "source_urls": [
-        "https://news.ycombinator.com/item?id=51139409",
-        "https://news.ycombinator.com/item?id=51139671",
-        "https://news.ycombinator.com/item?id=51145835"
+        "https://spacexsi.com/legal/terms-of-service",
+        "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       ],
-      "risk": "low"
+      "risk": "medium"
     }
   ],
-  "poll_message_id": 30,
-  "choice": 0
+  "poll_message_id": 31,
+  "choice": null
 }
